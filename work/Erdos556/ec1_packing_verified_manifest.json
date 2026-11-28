@@ -1,0 +1,74 @@
+{
+  "validation": "Direct Lean compilation and transitive axiom audit; not a LeftToSolve reference-check verdict",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "author": "@fqlx",
+  "support": [
+    "MatchingSplice.lean",
+    "FourBlockPathSupport.lean"
+  ],
+  "files": [
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1PathUnits.lean",
+      "sha256": "a632d2b788998ca261cfeb2039f3dee1837be06eb857c9975e5989a24830db14",
+      "lines": 121,
+      "olean_present": true,
+      "theorems": [
+        "EC1PathUnits.cycle_of_path_units"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1NeighborPairs.lean",
+      "sha256": "761556241108a6c0b96a7ad27f54d623964489f70d262f867ffa9666e7d8ce01",
+      "lines": 50,
+      "olean_present": true,
+      "theorems": [
+        "EC1PathUnits.choose_ordered_neighbor_pairs"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1BilateralPacking.lean",
+      "sha256": "91db80c856efa21d7e2b8d38f0e0494de4b6a0f77884696e4ec2f9ab847f4278",
+      "lines": 111,
+      "olean_present": true,
+      "theorems": [
+        "EC1PathUnits.cycle_of_alternating_path_units"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1PackedSlots.lean",
+      "sha256": "21a2882535cf9afa2adfb557eaf6d181cfd14010f90fdec181cf6a23bd0232e9",
+      "lines": 123,
+      "olean_present": true,
+      "theorems": [
+        "EC1PathUnits.leftUnitIndex_injective",
+        "EC1PathUnits.rightUnitIndex_injective",
+        "EC1PathUnits.sum_leftUnitLength",
+        "EC1PathUnits.sum_rightUnitLength"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1PackedCycle.lean",
+      "sha256": "d3f0859983ccd2e2e5776ddda48d48d5c0ed1b86a14c62ba23a64f61462002cf",
+      "lines": 149,
+      "olean_present": true,
+      "theorems": [
+        "EC1PathUnits.cycle_of_bilateral_packed_slots"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1ExceptionPacking.lean",
+      "sha256": "a20cd0c8bfdce673df0ae015d1db4ce4daf4942ce19d75005f59105967426959",
+      "lines": 124,
+      "olean_present": true,
+      "theorems": [
+        "EC1PathUnits.cycle_of_bilateral_exception_degrees"
+      ]
+    }
+  ]
+}

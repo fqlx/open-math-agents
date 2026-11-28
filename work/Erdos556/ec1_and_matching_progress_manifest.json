@@ -1,0 +1,68 @@
+{
+  "status": "Partial formal progress, not a proof of the whole theorem or of complete R1.H1/R1.H4",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "validation": "Each Lean module compiled and its named theorem axiom audit reported only propext, Classical.choice, Quot.sound. No whole-target reference check is claimed.",
+  "files": {
+    "EC1PathUnits.lean": {
+      "sha256": "a632d2b788998ca261cfeb2039f3dee1837be06eb857c9975e5989a24830db14",
+      "bytes": 4978
+    },
+    "EC1NeighborPairs.lean": {
+      "sha256": "761556241108a6c0b96a7ad27f54d623964489f70d262f867ffa9666e7d8ce01",
+      "bytes": 1789
+    },
+    "EC1BilateralPacking.lean": {
+      "sha256": "91db80c856efa21d7e2b8d38f0e0494de4b6a0f77884696e4ec2f9ab847f4278",
+      "bytes": 4552
+    },
+    "EC1PackedSlots.lean": {
+      "sha256": "21a2882535cf9afa2adfb557eaf6d181cfd14010f90fdec181cf6a23bd0232e9",
+      "bytes": 4719
+    },
+    "EC1PackedCycle.lean": {
+      "sha256": "d3f0859983ccd2e2e5776ddda48d48d5c0ed1b86a14c62ba23a64f61462002cf",
+      "bytes": 6309
+    },
+    "EC1ExceptionPacking.lean": {
+      "sha256": "a20cd0c8bfdce673df0ae015d1db4ce4daf4942ce19d75005f59105967426959",
+      "bytes": 5429
+    },
+    "EC1DensePaths.lean": {
+      "sha256": "c555a0c757cd45179990a862de7d81da8cf44b4fa5cfbd348a168c48ef5522cb",
+      "bytes": 6363
+    },
+    "EC1Cleaning.lean": {
+      "sha256": "2262194a537f067961e21fd8168fb91183cba7dcc9d8bd6ff2236b92c2ecc46f",
+      "bytes": 6161
+    },
+    "EC1CrossEdges.lean": {
+      "sha256": "4da2fd90cc9a080233801a021cf15bc26370103d3a751ae27e9b16c0da4a6846",
+      "bytes": 4529
+    },
+    "EC1OddPaths.lean": {
+      "sha256": "541fa5f54036abc2097a61b6ce75ad23b581bc572aa7ed0d0b30c2ce22b7c12c",
+      "bytes": 2635
+    },
+    "EC1TerminalCertificates.lean": {
+      "sha256": "9f039b5a9ea22d20845f10f060d84dcb8d9214f9b1a0b967ed1c33c86a0afa95",
+      "bytes": 8487
+    },
+    "EC1FiniteTypes.lean": {
+      "sha256": "06431f445635f49900d01f11a23aa8ffe5eb1a5edc4d50b4aa09b77bc57d1b10",
+      "bytes": 8303
+    },
+    "EC1DegreeTypes.lean": {
+      "sha256": "f70d60a5847e18d932cc30b5e1d8c85e0641c725ca912f20c15bdc6a256dd5c8",
+      "bytes": 3124
+    },
+    "EssentialVertex.lean": {
+      "sha256": "decb3e45532560ae792eb19f2738d1f30f4c3c2e530fa106d3591669b4a1b9e8",
+      "bytes": 9861
+    },
+    "ec1_packing_verified_manifest.json": {
+      "sha256": "ee45692126ff2c352a250a41445337992ade15ccc4b207f6dfc1ff6209e5d05f",
+      "bytes": 2336
+    }
+  }
+}

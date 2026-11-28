@@ -1,0 +1,12 @@
+This checkpoint adds independently kernel-checked EC1 path, cleaning, packing,
+finite exceptional-type, and terminal-certificate modules, plus a Tutte-based
+essential-vertex lemma. Exact source hashes and validation scope are in
+ec1_and_matching_progress_manifest.json. No full R1.H1 or R1.H4 result is claimed.
+
+It also includes LetzterQuarterCut.lean, whose exists_quarter_cut theorem was
+directly compiled and audited with only propext, Classical.choice, Quot.sound.
+It proves the finite averaging step used in the connected-matching completion
+argument. This is a supporting lemma, not the completed stability theorem.
+
+The previously accepted exact EC3 step is documented by EC3-accepted.txt,
+ec3_verified_manifest.json, and r1_h3_verdict.json. It is PR16321.

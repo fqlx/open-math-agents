@@ -1,6 +1,6 @@
 {
   "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even",
-  "status": "Assembled source; exact reference check required before a full proof is claimed.",
+  "status": "Expanded self-contained source passed the direct Lean check with the three standard axioms. It exceeds the platform 512 KiB file limit; the complete four-lemma decomposition passed all five unchanged project reference gates.",
   "modules": [
     {
       "name": "EC1Pattern",
@@ -579,7 +579,7 @@
     }
   ],
   "external_imports": [
-    "import FormalConjectures.ErdosProblems.\u00ab556\u00bb",
+    "import FormalConjectures.ErdosProblems.«556»",
     "import Mathlib.Algebra.BigOperators.Fin",
     "import Mathlib.Algebra.BigOperators.Group.Finset.Basic",
     "import Mathlib.Algebra.Order.Archimedean.Real.Basic",
@@ -620,5 +620,14 @@
   ],
   "lines": 20158,
   "bytes": 912565,
-  "sha256": "037c7c92204a0e718aa7b43870752d10cb0393faa65b225dadf7e8164e494c88"
+  "sha256": "037c7c92204a0e718aa7b43870752d10cb0393faa65b225dadf7e8164e494c88",
+  "direct_check": {
+    "source_sha256": "037c7c92204a0e718aa7b43870752d10cb0393faa65b225dadf7e8164e494c88",
+    "errors": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
 }

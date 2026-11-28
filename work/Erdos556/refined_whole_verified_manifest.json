@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-11-28T03:08:36.554136+00:00",
+  "source": "RefinedWholeAudit.lean",
+  "source_sha256": "a8be2de898a070410783c599ab1fb8319f73dfdc564021434cdef84495686f75",
+  "declaration": "MatchingStability.refined_large_even_ramsey",
+  "statement": "type_of% @Erdos556.erdos_556.variants.benevides_skokan_large_even",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "composition": "RefinedReduction R3.main applied to ec1_original,ec2_original,ec3_original,permuted_host_stability",
+  "reduction_sha256": "df89b707ed7823f86aebbe738d8b403b1ddc36e640506441a51c0d2ae4e86299"
+}

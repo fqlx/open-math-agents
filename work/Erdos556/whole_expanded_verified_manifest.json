@@ -11,5 +11,8 @@
     "Quot.sound"
   ],
   "statement": "type_of% @Erdos556.erdos_556.variants.benevides_skokan_large_even",
-  "scope": "Expanded single-file direct Lean check. Project reference gate pending compact source within512KiB."
+  "scope": "Expanded single-file direct Lean check of the exact original theorem. The source exceeds the 512 KiB per-submission limit; the complete R3 reduction and all four step files separately passed the unchanged project reference checker.",
+  "expanded_source": "WholeCombined.lean",
+  "expanded_source_sha256": "037c7c92204a0e718aa7b43870752d10cb0393faa65b225dadf7e8164e494c88",
+  "log": "whole_expanded_check.log"
 }

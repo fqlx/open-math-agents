@@ -1,7 +1,9 @@
-Full original theorem checked end to end.
+The full original theorem is proved and kernel-checked end to end.
 
-MatchingStability.original_large_even_ramsey has the exact original Benevides-Skokan large-even target and only propext, Classical.choice, Quot.sound. See original_absorption_verified_manifest.json and OriginalAbsorptionAudit.lean. All intermediate proofs are included. No unproved stability or absorption assumption remains.
+Three assemblies check the exact Benevides–Skokan large-even target: OriginalAbsorptionAudit.lean, expanded WholeCombined.lean, and RefinedWholeAudit.lean. All use only propext, Classical.choice, and Quot.sound. No unproved stability or absorption hypothesis remains.
 
-This is a readable modular source checkpoint. WholeCombined.lean is the expanded source before source compaction. The project one-file reference check is pending because the expanded source exceeds the 512 KiB submission limit. No full-target project acceptance or merger is claimed at this stage. The exact R1.H1, R1.H2, and R1.H3 proofs separately passed the unchanged reference checker.
+The unchanged project reference checker accepted the revised R3 reduction and all four completed step proofs R3.H1–H4. Each submission file is below the 512 KiB limit. The expanded original proof is retained as a complete readable source, independently checked by Lean.
 
-WholeProofOutline.md provides the mathematical exposition and full attribution.
+Parent reduction PR #14823 is open with remote CI queued at this checkpoint. Its merger is required before the four leaf proof PRs can be opened. This remaining publication order is separate from the completed mathematics and local verification.
+
+See COMPLETE-PROOF-README.md, COMPLETE-PROOF-CHECKPOINT.json, and WholeProofOutline.md for the final source and verification record.

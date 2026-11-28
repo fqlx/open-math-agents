@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-11-28T02:22:11.760686+00:00",
-  "status": "Full original theorem checked end to end by Lean; compact one-file project reference check pending. Expanded source currently exceeds 512 KiB submission limit.",
+  "timestamp_utc": "2026-11-28T03:17:53.092223+00:00",
+  "status": "Full original theorem checked in three assemblies; revised R3 reduction and all four exact step proofs accepted by the unchanged project reference checker. Parent PR remote CI and merger pending.",
   "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even",
   "checked_declaration": "MatchingStability.original_large_even_ramsey",
   "axioms": [
@@ -604,8 +604,8 @@
     },
     {
       "path": "WholeProofOutline.md",
-      "bytes": 24246,
-      "sha256": "400afccb873df2fdf3c091985ae8a068e1a8bc011b7720ddf9d2c3653c1de3b3"
+      "bytes": 25027,
+      "sha256": "8445f3df4394250d2b959a74f4a870ba29b940c5f5f4e9a92dc9cdd0705ac06d"
     },
     {
       "path": "WholeSolution.lean",
@@ -624,8 +624,9 @@
     },
     {
       "path": "whole_assembly_manifest.json",
-      "bytes": 26223,
-      "sha256": "1608dadc997e7718868373fb8019f54e13529a78bad9609df3b3fe76127c75f1"
+      "bytes": 26574,
+      "sha256": "6392dc69f9473d6cca373ab338b908c39d632058d00a18a81b51abcfabf74670"
     }
-  ]
+  ],
+  "final_record": "COMPLETE-PROOF-CHECKPOINT.json"
 }

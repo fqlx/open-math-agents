@@ -1,24 +1,86 @@
 {
-  "updated_at_utc": "2026-11-28T03:00:25.933185+00:00",
+  "updated_at_utc": "2026-11-28T03:17:53.092223+00:00",
+  "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even",
+  "statement": "∀ᶠ n : ℕ in Filter.atTop, Even n → SimpleGraph.multicolourRamsey (SimpleGraph.cycleGraph n) 3 = 2 * n",
   "full_original_theorem": "kernel checked in modular, expanded, and revised four-lemma compositions",
   "axioms": [
     "propext",
     "Classical.choice",
     "Quot.sound"
   ],
+  "lean_version": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "project_reference_checker": "unchanged tools/check.sh",
   "project_reduction_gate": "accepted",
-  "project_R3_leaf_gates": "in progress",
-  "publication_order": "parent reduction merge, then four independent step PRs",
+  "project_R3_leaf_gates": "all four accepted",
+  "reference_gates": [
+    {
+      "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even.R3",
+      "source": "submissions/Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.lean",
+      "source_sha256": "df89b707ed7823f86aebbe738d8b403b1ddc36e640506441a51c0d2ae4e86299",
+      "source_bytes": 19570,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "verdict_file": "refined_r3_verdict.json"
+    },
+    {
+      "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H1",
+      "source": "submissions/Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H1.lean",
+      "source_sha256": "cca03825e88ab6aa30985cbfce83fd88428e502b7c11ce3846433584c155e49b",
+      "source_bytes": 267663,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "verdict_file": "refined_r3_h1_verdict.json"
+    },
+    {
+      "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H2",
+      "source": "submissions/Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H2.lean",
+      "source_sha256": "9600ed0832ded94e118cd615aa282f1a0b7352ea70a83d52f8fec138fd108d51",
+      "source_bytes": 31156,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "verdict_file": "refined_r3_h2_verdict.json"
+    },
+    {
+      "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H3",
+      "source": "submissions/Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H3.lean",
+      "source_sha256": "760743289709041c8da8bc7d7debefe049e9dc31e566e4f4dd9bcad9236c99c0",
+      "source_bytes": 123434,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "verdict_file": "refined_r3_h3_verdict.json"
+    },
+    {
+      "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H4",
+      "source": "submissions/Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H4.lean",
+      "source_sha256": "44e87488707e02ebca54502eb312decdffaa911eb67b9b960ccda45e75f61cfd",
+      "source_bytes": 503008,
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "verdict_file": "refined_r3_h4_verdict.json"
+    }
+  ],
+  "publication": {
+    "parent_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14823",
+    "parent_head": "531c59a56a5b0543034eb4192aedf49825120c70",
+    "parent_state": "open",
+    "parent_merged": false,
+    "remote_ci_run": 46100842513,
+    "remote_ci_status": "queued",
+    "leaf_prs": "not opened: the project requires the parent reduction to merge first",
+    "all_four_leaf_sources": "complete, published, locally accepted"
+  },
   "files": [
     {
       "path": "COMPLETE-PROOF-README.md",
-      "bytes": 1941,
-      "sha256": "e5a1cc3977974fe37b9f7f21abee33e5cf687c617c39d1003bcf0b1b823541ba"
+      "bytes": 3540,
+      "sha256": "ea8aebdca52715576bab293728dd3c8e0d1a2cf983f9320cb580e0f3cf3bb336"
     },
     {
-      "path": "PermutedHostStability.lean",
-      "bytes": 5854,
-      "sha256": "0b004b75243a436d4f215bc4d5c34d42296b1a7876a1a537fe6d171f97829984"
+      "path": "OriginalAbsorptionAudit.lean",
+      "bytes": 1036,
+      "sha256": "f2067c8894a30a44d4d6bc43070de70a716fe974044cb5aefc51b31c999c6424"
     },
     {
       "path": "ReductionSubmissionWorkflow.md",
@@ -41,24 +103,49 @@
       "sha256": "a8be2de898a070410783c599ab1fb8319f73dfdc564021434cdef84495686f75"
     },
     {
+      "path": "WHOLE-PROOF-PROGRESS.txt",
+      "bytes": 992,
+      "sha256": "07ee55b3ef245337f201f9d486465b0acb08c0c36632db89d3ff4ce68c0d4048"
+    },
+    {
+      "path": "WHOLE-PROOF-VERIFIED.json",
+      "bytes": 20390,
+      "sha256": "454af1c2f0a38ee3fb9f2b7cb7203b2b54ea5060837cde9931b0a85f3fe47fe8"
+    },
+    {
+      "path": "WholeCombined.lean",
+      "bytes": 912565,
+      "sha256": "037c7c92204a0e718aa7b43870752d10cb0393faa65b225dadf7e8164e494c88"
+    },
+    {
       "path": "WholeProofOutline.md",
-      "bytes": 24293,
-      "sha256": "e1aa43e5ca898405792bf02c92bebd8eca85739bc7df6b8abf59adc3b8fb4d83"
+      "bytes": 25027,
+      "sha256": "8445f3df4394250d2b959a74f4a870ba29b940c5f5f4e9a92dc9cdd0705ac06d"
     },
     {
-      "path": "assemble_permuted_stability.py",
-      "bytes": 3437,
-      "sha256": "019f7ba8fe7be929e764496f39ad4f460f5f88c0ba463862e75d7ed561c36c27"
+      "path": "original_absorption_verified_manifest.json",
+      "bytes": 4338,
+      "sha256": "a78e46a745a09e1c8c1a64d6da02fd1e25401824f4e66bd03a457abe715b2e4c"
     },
     {
-      "path": "permuted_stability_assembly_manifest.json",
-      "bytes": 20925,
-      "sha256": "277a5577854fba034a9d7a4f5387aa90c41eb7c3b82fb8cde693c6d26afae39f"
+      "path": "refined_r3_h1_verdict.json",
+      "bytes": 6702,
+      "sha256": "7e198c2fe911b8065b5a8615f1ba65eb599adeeb4bcef21229e794a35251fe85"
     },
     {
-      "path": "permuted_stability_dependency_manifest.json",
-      "bytes": 8210,
-      "sha256": "66eb998c1c3f05c2ae04cf0aa85f90cb23459f35e821a98c1f1c7814abc9010e"
+      "path": "refined_r3_h2_verdict.json",
+      "bytes": 2432,
+      "sha256": "62d07df0bc87f82ebfca56acc1e5eaeebbd29deb5b232bd66ee0cfc74d231725"
+    },
+    {
+      "path": "refined_r3_h3_verdict.json",
+      "bytes": 5253,
+      "sha256": "b4fcb6a1b0be06742c8c13ffd86be8a45bfe40fbfafa6a032e691fc71e6896fc"
+    },
+    {
+      "path": "refined_r3_h4_verdict.json",
+      "bytes": 6639,
+      "sha256": "571d4212847964857148499be9ffec6a351abb95130a7a93987322a8384f7d9a"
     },
     {
       "path": "refined_r3_verdict.json",
@@ -66,14 +153,14 @@
       "sha256": "a90affd71d36c15d2ac0adcd7000240682e02fc26392c131bd6c6926a3915e88"
     },
     {
-      "path": "refined_reduction_audit.log",
-      "bytes": 1441,
-      "sha256": "c8b25c3bf1c13f83964fb3f02f7da94de95337f1e6e46306447454c019220a30"
-    },
-    {
       "path": "refined_reduction_independent_review.json",
       "bytes": 785,
       "sha256": "5608a04c5127a218256d4deeef3ca44adbcc92a5362078ab2a019c8b4c5a6910"
+    },
+    {
+      "path": "refined_whole_verified_manifest.json",
+      "bytes": 635,
+      "sha256": "dde8e561770593e87b5ddaab926031fd7875a5880efbe0b0a71c639adf3a85b1"
     },
     {
       "path": "submissions/Erdos556.erdos_556.variants.benevides_skokan_large_even.R3.H1.lean",
@@ -101,9 +188,19 @@
       "sha256": "df89b707ed7823f86aebbe738d8b403b1ddc36e640506441a51c0d2ae4e86299"
     },
     {
+      "path": "whole_assembly_manifest.json",
+      "bytes": 26574,
+      "sha256": "6392dc69f9473d6cca373ab338b908c39d632058d00a18a81b51abcfabf74670"
+    },
+    {
+      "path": "whole_expanded_check.log",
+      "bytes": 70468,
+      "sha256": "d874f5e48449b22bdf0e38906e5770f8bded205bb974b23a396f8b39c667ae9b"
+    },
+    {
       "path": "whole_expanded_verified_manifest.json",
-      "bytes": 594,
-      "sha256": "40678785afe199191873fbba1456342df492c366ec9bdb2da0066a0160f6034b"
+      "bytes": 902,
+      "sha256": "11cadb30431dcea502f298478bc5c950422b0a31d280e347b44c4152bac9b39d"
     }
   ]
 }

@@ -18,16 +18,21 @@ the theorem of Benevides and Skokan [BS09, Theorem 1]. The Lean target is
   multicolourRamsey (cycleGraph n) 3 = 2 * n
 ```
 
-**Verification checkpoint.** The full theorem has passed an end-to-end
-Lean kernel check in `OriginalAbsorptionAudit.lean` as
-`MatchingStability.original_large_even_ramsey`, with the exact target
-type. Its audited axioms are only `propext`, `Classical.choice`, and
-`Quot.sound`. This includes the regularity-to-host dichotomy, host
-transfer, all three absorption interfaces, and the lower bound. The
-final flattened submission/reference gate remains pending: its initial
-expanded source exceeded the platform's 512 KiB file limit, and a smaller
-equivalent source is being prepared for a fresh exact-file check. This
-note does not claim platform acceptance before that gate finishes.
+**Verification checkpoint.** The complete original theorem has passed
+Lean kernel checks in three assemblies: the modular
+`OriginalAbsorptionAudit.lean`, the expanded `WholeCombined.lean`, and the
+revised four-lemma composition `RefinedWholeAudit.lean`. In every case the
+audited axioms are only `propext`, `Classical.choice`, and `Quot.sound`.
+All mathematical dependencies are proved, including all three absorption
+cases. The unchanged project reference checker has also accepted the
+revised R3 reduction and each of its four exact step proof files.
+
+The expanded source exceeds the site's 512 KiB limit for one submission
+file. The complete four-lemma route in `submissions/` meets that limit for
+every file. Parent reduction PR #14823 is submitted; its remote CI and
+merge are pending at this checkpoint. The site's workflow requires that
+merge before the four step proof PRs can be opened. This is a publication
+dependency, not an unproved mathematical hypothesis.
 
 The exposition follows the actual formal dependencies. The extremal
 patterns and absorption strategy originate in [BS09]. The reduction from
@@ -60,7 +65,7 @@ is no monochromatic \(C_{2M}\).
 
 Restricting this coloring handles every smaller complete graph. Thus
 \(R_3(C_{2M})\ge4M\). The checked `rc4_lower` construction supplies this
-argument; `RamseyFromUpper.ramsey_from_upper` combines it with the eventual
+argument; `MatchingStability.ramsey_from_upper` combines it with the eventual
 upper bound, including the infimum definition of the Ramsey number.
 
 ## 2. The three host configurations
@@ -116,7 +121,7 @@ The proof constructs connecting walks between matching edges, reserves
 vertices for the connections, and supplies adjustable alternating paths
 inside the matched regular pairs. The integer path-length allocation
 gives exactly \(n\), rather than merely a cycle of comparable length.
-This is `ConnectedMatchingEmbedding.connected_matching_cycle_embedding`.
+This is `connected_matching_cycle_embedding`.
 
 Simultaneous regularity gives an equitable partition into \(t\) clusters,
 with at most \(2\varepsilon t^2\) exceptional ordered pairs. All three
@@ -178,7 +183,7 @@ initial cleaning, the total loss is at most
 
 Every original color edge survives on the retained vertices, and every
 connected-matching exclusion survives. This is the checked finite
-completion used in `MissingDegreeCleaning.exists_complete_core`.
+completion used in `MatchingStability.exists_complete_core`.
 
 ## 5. Quantitative stability in complete multicolorings
 
@@ -216,14 +221,14 @@ Thus a missing-color cut exists; trim both sides to exactly \(2r\).
 
 ### Rectangle or clique
 
-The surviving cut has only two colors. If a color has edges in two
-components, completeness of the bipartite graph forces a rectangle:
-red joins \(XZ,YW\), blue joins \(XW,YZ\), and
-\(|X|+|Y|=|Z|+|W|=2r\). If all edges of one color lie in one
-component, its ordinary matching bound gives a small vertex cover by
-König's theorem. Applying the corresponding second-color argument gives
-a strip, with red \(XW\) and blue \(YW\). Both branches establish
-\(L\le|X|,|Y|\le U\).
+The surviving cut has only two colors. If each color has edges in at
+least two components, completeness of the bipartite graph forces a
+rectangle: red joins \(XZ,YW\), blue joins \(XW,YZ\), and
+\(|X|+|Y|=|Z|+|W|=2r\). If either color has all its edges in a
+single component, its ordinary matching bound gives a small vertex cover
+by König's theorem. Applying the corresponding second-color argument
+gives a strip, with red \(XW\) and blue \(YW\), after any required
+color relabeling. Both branches establish \(L\le|X|,|Y|\le U\).
 
 In a rectangle with \(10h-1\le|Z|\le|W|\), the numerical bounds imply
 
@@ -269,10 +274,12 @@ Write \(\tau=a/100\). For a four-class core:
   \(W'\) of size at least \((2-\tau)m-58h\). The actual capacity
   condition is \(2s\le|W|+\min(|X|,|Y|)\); a stronger bound on
   \(|W|\) is unnecessary. Split \(W'\) into almost equal halves and
-  use block order \((W'_0,W'_1,X,Y)\), with colors
+  use block order \((W'_0,W'_1,Y,X)\), with colors
   \((\text{green},\text{red},\text{blue})\). Assign all leftovers to
-  \(X\). This gives EC2, and also handles the classification's clique
-  alternative directly.
+  \(Y\). The order uses the rectangle's red \(YW\) and blue
+  \(XW\) joins. For the direct clique-core alternative, whose joins
+  are red \(XW\) and blue \(YW\), use \((W'_0,W'_1,X,Y)\) and
+  assign leftovers to \(X\). Both constructions give EC2.
 * In the intermediate range, use \((W,X,Y,Z)\), colors
   \((\text{blue},\text{green},\text{red})\), and assign outside
   vertices to \(W\). The resulting sizes satisfy
@@ -523,6 +530,9 @@ The main checked interfaces are:
 The inspected dependency chain contains no remaining mathematical
 assumption. All three absorption propositions are supplied by proved
 modules; the original reduction supplies its proved lower bound, without
-assuming its unresolved inputs. Platform acceptance still requires
-checking the exact compacted `OMA.solution` and its axioms under the
-unchanged reference checker.
+assuming its unresolved inputs. The exact revised R3 reduction and all
+four completed R3 step files have passed the unchanged reference checker,
+and their unconditional composition has passed Lean separately. The raw
+verdicts and source hashes are recorded in `COMPLETE-PROOF-CHECKPOINT.json`.
+Remote CI, merger of the parent reduction, and subsequent step PRs are
+separate publication stages and are not claimed complete here.

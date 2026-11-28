@@ -1,0 +1,980 @@
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:301:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:382:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:424:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:535:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:556:0: warning: automatically included section variable(s) unused in theorem `FinitePartitionExtension.outside_not_mem`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:603:0: warning: automatically included section variable(s) unused in theorem `FinitePartitionExtension.outside_card`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:620:0: warning: automatically included section variable(s) unused in theorem `FinitePartitionExtension.failures_card_le`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:679:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:824:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:904:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1355:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1382:0: warning: automatically included section variable(s) unused in theorem `ReducedMulticoloring.graph_adj`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1388:0: warning: automatically included section variable(s) unused in theorem `ReducedMulticoloring.edge_of_good_pair`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1514:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1615:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1737:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1825:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:1988:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2096:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2279:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2346:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2492:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2574:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2748:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2790:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2862:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:2876:0: warning: automatically included section variable(s) unused in theorem `MatchingStability.QuantitativeFourBlockCore.W_lower_real`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3048:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3166:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3237:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3293:8: warning: Try `simp at he` instead of `simpa using he`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3304:12: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3327:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3523:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3659:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3798:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:3960:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:4102:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:4291:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:4450:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:4568:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:4709:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:4858:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5039:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5167:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5180:5: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5180:18: warning: Variable name `hrs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5296:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5455:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5556:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5747:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5818:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:5911:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6031:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6269:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6399:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6474:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6563:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6625:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6654:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6687:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6783:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:6965:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7041:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7155:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7234:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7300:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7394:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7408:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7522:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7576:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7804:42: warning: `List.IsChain.rel_head` has been deprecated: Use `List.IsChain.rel` instead
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7845:5: warning: Variable name `hcA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7845:20: warning: Variable name `hcB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7935:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7984:32: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at hzq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:7992:32: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at hzq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8044:36: warning: `List.IsChain.rel_head` has been deprecated: Use `List.IsChain.rel` instead
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8039:17: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.singleton_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8298:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8446:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8228:34: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [W₀, List.mem_cons, List.not_mem_nil, or_false] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8349:45: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ins, List.mem_cons, List.not_mem_nil, or_false] at he_ins
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8363:45: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ins, List.mem_cons, List.not_mem_nil, or_false] at he_ins
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8462:45: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ins, List.mem_cons, List.not_mem_nil, or_false] at he_ins
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8472:45: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ins, List.mem_cons, List.not_mem_nil, or_false] at he_ins
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8546:34: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [W₀, List.mem_cons, List.not_mem_nil, or_false] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8552:34: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [W₀, List.mem_cons, List.not_mem_nil, or_false] at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8561:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8599:16: warning: This simp argument is unused:
+  List.countP_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8619:14: warning: This simp argument is unused:
+  List.countP_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hf']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8655:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8667:12: warning: `Fin.coe_sub` has been deprecated: Use `Fin.val_sub` instead
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8775:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8831:5: warning: Variable name `hCapCard` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCapCard
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:8833:5: warning: Variable name `hBodyVcard` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBodyVcard
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:9001:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:9019:5: warning: Variable name `hlen_L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlen_L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:9029:12: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:9034:12: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:9034:25: warning: Variable name `hiL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hiL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:9856:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:9949:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10003:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10104:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10206:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10377:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10530:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10672:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10846:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:10908:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11040:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11084:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11333:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11335:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11350:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11352:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11367:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11369:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11496:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11639:15: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11768:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11904:19: warning: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_succ] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11904:37: warning: This simp argument is unused:
+  Fin.val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_castSucc] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11910:19: warning: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_succ] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11903:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11903:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11904:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11909:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11909:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11909:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11910:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:11926:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:12080:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:12137:47: warning: This simp argument is unused:
+  Fin.sum_univ_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_last, Fin.val_zero, zero_add, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:12137:66: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_last, Fin.val_zero, Fin.sum_univ_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:12200:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:12992:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13071:5: warning: Variable name `hr1x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr1x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13187:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13290:0: warning: automatically included section variable(s) unused in theorem `EC1RegularPartition.colour_degree_sum`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13434:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13457:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13507:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13597:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13617:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13697:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13718:24: warning: This simp argument is unused:
+  sum_const_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_const, add_zero, nsmul_eq_mul, hzero, hpos, card_univ, Fintype.card_fin, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13718:40: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_const, sum_const_zero, nsmul_eq_mul, hzero, hpos, card_univ, Fintype.card_fin, one_mul,
+    mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13719:33: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_const, sum_const_zero, add_zero, nsmul_eq_mul, hzero, hpos, card_univ, Fintype.card_fin,
+    mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13701:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13701:37: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13728:67: warning: This simp argument is unused:
+  sum_const_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightUnitLength, sum_add_distrib, sum_ite, sum_const, add_zero, nsmul_eq_mul, hc, card_univ,
+    Fintype.card_fin, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13729:4: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightUnitLength, sum_add_distrib, sum_ite, sum_const, sum_const_zero, nsmul_eq_mul, hc, card_univ,
+    Fintype.card_fin, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13740:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13802:44: warning: This simp argument is unused:
+  dif_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_pos, Fin.val_castSucc, Fin.val_succ, hj', Nat.zero_add, zero_div,
+    zero_add, show (0 : ℕ) ≠ 1 by omega, add_zero, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13803:29: warning: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', zero_div,
+    zero_add, show (0 : ℕ) ≠ 1 by omega, add_zero, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13803:42: warning: This simp argument is unused:
+  zero_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', Nat.zero_add,
+    zero_add, show (0 : ℕ) ≠ 1 by omega, add_zero, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13804:12: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', Nat.zero_add,
+    zero_div, zero_add, show (0 : ℕ) ≠ 1 by omega, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13804:21: warning: This simp argument is unused:
+  Sum.elim_inl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', Nat.zero_add,
+    zero_div, zero_add, show (0 : ℕ) ≠ 1 by omega, add_zero, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13804:34: warning: This simp argument is unused:
+  Sum.elim_inr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', Nat.zero_add,
+    zero_div, zero_add, show (0 : ℕ) ≠ 1 by omega, add_zero, Sum.elim_inl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13809:44: warning: This simp argument is unused:
+  dif_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (2 : ℕ) ≠ 1 by omega,
+    show (1 : ℕ) + 1 = 2 by omega, Nat.div_self, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13811:12: warning: This simp argument is unused:
+  Nat.div_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj',
+    show (2 : ℕ) ≠ 1 by omega, show (1 : ℕ) + 1 = 2 by omega, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13811:25: warning: This simp argument is unused:
+  Sum.elim_inl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj',
+    show (2 : ℕ) ≠ 1 by omega, show (1 : ℕ) + 1 = 2 by omega, Nat.div_self, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13811:38: warning: This simp argument is unused:
+  Sum.elim_inr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [X, leftUnitIndex, hi, hi', dif_neg, dif_pos, Fin.val_castSucc, Fin.val_succ, hj',
+    show (2 : ℕ) ≠ 1 by omega, show (1 : ℕ) + 1 = 2 by omega, Nat.div_self, Sum.elim_inl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13827:42: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, rightUnitIndex, hi, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (0 : ℕ) ≠ 1 by omega,
+    zero_add, zero_div, dif_neg, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13827:51: warning: This simp argument is unused:
+  zero_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, rightUnitIndex, hi, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (0 : ℕ) ≠ 1 by omega,
+    zero_add, add_zero, dif_neg, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13827:60: warning: This simp argument is unused:
+  dif_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, rightUnitIndex, hi, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (0 : ℕ) ≠ 1 by omega,
+    zero_add, add_zero, zero_div, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13828:10: warning: This simp argument is unused:
+  Sum.elim_inl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, rightUnitIndex, hi, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (0 : ℕ) ≠ 1 by omega,
+    zero_add, add_zero, zero_div, dif_neg, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13832:57: warning: This simp argument is unused:
+  Nat.div_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, rightUnitIndex, hi, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (2 : ℕ) ≠ 1 by omega,
+    show (1 : ℕ) + 1 = 2 by omega, dif_neg, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13832:70: warning: This simp argument is unused:
+  dif_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, rightUnitIndex, hi, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (2 : ℕ) ≠ 1 by omega,
+    show (1 : ℕ) + 1 = 2 by omega, Nat.div_self, Sum.elim_inl, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13833:10: warning: This simp argument is unused:
+  Sum.elim_inl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, rightUnitIndex, hi, dif_pos, Fin.val_castSucc, Fin.val_succ, hj', show (2 : ℕ) ≠ 1 by omega,
+    show (1 : ℕ) + 1 = 2 by omega, Nat.div_self, dif_neg, Sum.elim_inr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:13890:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:14019:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:14179:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:15516:27: warning: Declaration contains the pattern the expression ∃ j,
+  v ∈ F →
+    10 * (e + 6) + 10 ≤
+      #(filter ((c j).Adj v) (W a)). Did you mean ∃ j, v ∈ F ∧ 10 * (e + 6) + 10 ≤ #(filter ((c j).Adj v) (W a))?
+
+Note: This linter can be disabled with `set_option linter.style.existsImplication false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:16243:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:16316:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:16418:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:16602:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:17117:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:17511:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:17528:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:17538:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:17556:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:17581:8: warning: `Fin.coe_sub` has been deprecated: Use `Fin.val_sub` instead
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18009:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18009:19: warning: Unused tactic linter: `first
+| exact Ccap
+| exact Ucap
+| positivity` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18107:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18138:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18171:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18138:15: warning: Unused tactic linter: `linarith` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18171:15: warning: Unused tactic linter: `linarith` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18183:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18194:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18417:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18442:8: warning: `Fin.coe_sub` has been deprecated: Use `Fin.val_sub` instead
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18675:5: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:18851:5: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:19293:36: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:19409:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:19491:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:19686:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:19725:23: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:19740:23: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:19897:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:20048:21: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:20051:21: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:20055:21: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:20099:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/workspace/scratch/9eb232292519/WholeExpandedAudit.lean:20144:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

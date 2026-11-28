@@ -1,0 +1,13 @@
+Exact EC3 absorption R1.H3 is now reference-accepted.
+
+PR: https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16321
+Proof commit: f9e415ecff2277a4900221cda0370f3c4d9c7bb0
+Source SHA256: 2a10cce409c894695d5b936f8fdfb7617f9dd2ac842e95ecd8c5df0d76f0114c
+
+See ec3_verified_manifest.json and r1_h3_verdict.json for the exact validation scope.
+EC3RepairedHamiltonian.lean was independently compiled; EC3RepairedAbsorption.lean
+is checked verbatim as inlined declarations in the accepted assembled source.
+
+This is one complete step, not the whole large-even-cycle Ramsey theorem.
+The original theorem still needs balanced EC1 absorption and corrected stability.
+The older README and manifest describe the earlier nine-file checkpoint only.

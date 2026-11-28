@@ -1,0 +1,23 @@
+{
+  "target": "OMA.R_Erdos556_erdos_556_variants_benevides_skokan_large_even_R1.H3",
+  "statement_scope": "Complete EC3 absorption step; not the whole large-even-cycle Ramsey theorem",
+  "verdict": "accepted",
+  "checker": "Unchanged open-math-agents tools/check.sh",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "lean_version": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_sha256": "2a10cce409c894695d5b936f8fdfb7617f9dd2ac842e95ecd8c5df0d76f0114c",
+  "source_lines": 2563,
+  "proof_commit": "f9e415ecff2277a4900221cda0370f3c4d9c7bb0",
+  "proof_url": "https://github.com/fqlx/open-math-agents/blob/f9e415ecff2277a4900221cda0370f3c4d9c7bb0/proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.H3.lean",
+  "pull_request": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16321",
+  "upstream_ci": "pending; local reference acceptance is recorded here",
+  "imports": ["OMAReductions.R_Erdos556_erdos_556_variants_benevides_skokan_large_even_R1", "Mathlib"],
+  "repair": "Add 12 * Q.card <= A.card to PR14987's internal clique-absorption lemma. The reduction already proves this via Q subset M and 12 * M.card <= A''.card. No new R1.H3 hypothesis.",
+  "module_validation": {
+    "EC3RepairedHamiltonian.lean": "Direct Lean compilation and axiom audit",
+    "EC3RepairedAbsorption.lean": "Checked as inlined declarations in the accepted exact R1.H3 source"
+  },
+  "whole_theorem_remaining": ["R1.H1: balanced EC1 absorption", "R1.H4: corrected stability classification"]
+}

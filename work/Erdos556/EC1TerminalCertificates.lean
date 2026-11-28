@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.Data.Finset.Card
+import Mathlib.Tactic
 
 /-!
 Finite packing certificates for the five-exception terminal case in the

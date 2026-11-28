@@ -1,12 +1,13 @@
-This checkpoint adds independently kernel-checked EC1 path, cleaning, packing,
-finite exceptional-type, and terminal-certificate modules, plus a Tutte-based
-essential-vertex lemma. Exact source hashes and validation scope are in
-ec1_and_matching_progress_manifest.json. No full R1.H1 or R1.H4 result is claimed.
+Checked progress toward the Benevides–Skokan large-even-cycle theorem
 
-It also includes LetzterQuarterCut.lean, whose exists_quarter_cut theorem was
-directly compiled and audited with only propext, Classical.choice, Quot.sound.
-It proves the finite averaging step used in the connected-matching completion
-argument. This is a supporting lemma, not the completed stability theorem.
+This is a partial-progress checkpoint, not a proof of the whole theorem.
 
-The previously accepted exact EC3 step is documented by EC3-accepted.txt,
-ec3_verified_manifest.json, and r1_h3_verdict.json. It is PR16321.
+Exact EC3 absorption R1.H3 passed the unchanged reference checker and is submitted as PR 16321: https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/16321 . Exact EC2 absorption R1.H2 was also reference-accepted locally. EC1 and stability remain unfinished.
+
+The EC1 components here include density cleaning to exact four-block cores, prescribed-endpoint paths, all exceptional packing wrappers, six special-type uniqueness, the internal-edge Claim23, regular-vertex allocation, finite F=4/5/6 classification, the F=5 sixteen-case certificate, and color/block relabeling. The finite EC1 case assembly is still in progress.
+
+The stability components include direct Tutte proofs of essential-vertex and saturated matching-free star structure, maximal connected-matching-free multicoloring, matching restriction to components, the bound of five components for |V|<=4s, finite quarter-cut averaging and the stars-and-types nonedge bound, König cover extraction, and the exact two-color bipartite classification (Letzter Lemma 5.2). Full Lemma 5.1, quantitative stability, completion, and the regularity composition remain in progress.
+
+The named theorem audits use only propext, Classical.choice, and Quot.sound. See ec1_stability_checked_manifest.json for source hashes. Sources are checked with Lean4.33.1 against Formal Conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53. For local scratch module imports add this directory to LEAN_PATH and compile dependencies first.
+
+Credit: @fqlx. EC1 follows Benevides and Skokan (2009); the stability route follows Letzter. Existing extracted helpers retain their author notices and provenance. EGMinimal changes only the broad imports of the previously audited Erdős–Gallai source.

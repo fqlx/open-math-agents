@@ -1,0 +1,144 @@
+{
+  "status": "Checked partial progress. EC1 finite assembly and the whole Ramsey theorem are not yet proved.",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "validation": "Each listed Lean source compiled and its named theorem audit used only propext, Classical.choice, Quot.sound. No whole-target acceptance is claimed.",
+  "files": {
+    "EC1TerminalCertificates.lean": {
+      "sha256": "38f0e89bba08e1f22a13ece489f0c8f3686e03b666b48fd378c7a3364711b71b",
+      "bytes": 8526
+    },
+    "EC1PathHubs.lean": {
+      "sha256": "65a31e2b59a4e8e4cd73e7070e2b1688d8a03468344cf72d19afe4dc2b3c9c23",
+      "bytes": 3492
+    },
+    "EC1Pattern.lean": {
+      "sha256": "6d2b5c518188183f19c5e7fcd167c9c7d671e3f1f841013a2fd5a8f7b4cf6e50",
+      "bytes": 1262
+    },
+    "EC1ExactCores.lean": {
+      "sha256": "cfcc9409677920ecec42d5206fd02b814375066ad8672752ff8086f70667f12e",
+      "bytes": 4725
+    },
+    "EC1SpecialVertices.lean": {
+      "sha256": "475118bbb27854cdc273de84a9f5a60e451ad3b26dbd707b3fd03b587124e928",
+      "bytes": 6912
+    },
+    "EC1HubTypes.lean": {
+      "sha256": "f08377d8b4c775e2ee292285cfda957aba3bc80a4e71c8d3e4285ad380a1c2ae",
+      "bytes": 7216
+    },
+    "EC1Parameters.lean": {
+      "sha256": "b9aaeccabcf588d170d114a0c46b36ff40fae6c0a824d4ad3e7874001bf6c1ab",
+      "bytes": 4350
+    },
+    "EC1CoreReduction.lean": {
+      "sha256": "a651d1e2378a1e8e44855563b694094998de6c0230d5907c98c3734d96dad327",
+      "bytes": 4765
+    },
+    "EC1InternalPaths.lean": {
+      "sha256": "f51afe0316988d715597956c8a8da017380680847717953d8e974b2e9f66fe4e",
+      "bytes": 11500
+    },
+    "EC1Claim23.lean": {
+      "sha256": "c8c6f7eb1faa40175c01dc7726be1659bc17b57295e83e1062c315886d586ac5",
+      "bytes": 13741
+    },
+    "EC1SpecialSets.lean": {
+      "sha256": "855b8311275f3b2d0e4b7a1948234956f77c02fbf16d927dd240215b05ab47b5",
+      "bytes": 7250
+    },
+    "EC1GraphPacking.lean": {
+      "sha256": "f8e94a2ba41f9a1167d92d5cca52af96c186ea5268365ec9c7b6ff8c7c0ab8ef",
+      "bytes": 1743
+    },
+    "EC1PartPacking.lean": {
+      "sha256": "930d7aba39ebf0aa3966b2d69e4fceb451e2cd0aa8542f88f599b6e4f1bf9598",
+      "bytes": 4463
+    },
+    "EC1BalancedPacking.lean": {
+      "sha256": "b70455ee77db6c0241aea2220d71f8d6a3aa5a418673c8732149393276c8e3e9",
+      "bytes": 2748
+    },
+    "EC1GreenPacking.lean": {
+      "sha256": "69542c2384db7a2706c52b1a164363b1a0566c4c611cab66f0f34eac0a1d0993",
+      "bytes": 4051
+    },
+    "EC1CertificatePacking.lean": {
+      "sha256": "05adc3fd4a8abbd97886b501185eb0d5b333d82f6c6d795c11c165f89e38c83e",
+      "bytes": 7739
+    },
+    "EC1PathPacking.lean": {
+      "sha256": "da4e2c364b947320bd864d40469382795c95d93e5bc292cce2d6034083e3949e",
+      "bytes": 4299
+    },
+    "EC1FourHubs.lean": {
+      "sha256": "7a6756fdcaa35c25b01fc8081a694dda9601c4ca1bfb40fa922f954b86d8f46a",
+      "bytes": 4483
+    },
+    "EC1RegularPartition.lean": {
+      "sha256": "1be4101d6d5bae74a4202dd54cb0452d8ebc36a57679aeac3abf48092d50b275",
+      "bytes": 7711
+    },
+    "EC1BlockCounts.lean": {
+      "sha256": "581b178687786a55cb0247bab3e399e9201be05f8bbb5571c3b6211c65d73b4f",
+      "bytes": 2065
+    },
+    "EC1SpecialTransport.lean": {
+      "sha256": "82525c4b9684ce02e05e4f941878dc0a625bd1a1dc9571fe91e6a819570ca44a",
+      "bytes": 3399
+    },
+    "EGMinimal.lean": {
+      "sha256": "93541ec334e341e885cf99f37ed95c9e155cc1fafec2b8517087db25e999b4a3",
+      "bytes": 40985
+    },
+    "MatchingTrimming.lean": {
+      "sha256": "d28724bb962b9981e0f30b9fc1809408f5278615252ede83d251f330a909d9c6",
+      "bytes": 3992
+    },
+    "SaturatedStar.lean": {
+      "sha256": "60e3ccb6346b558da977d9393ca614be244c2251bbf29562d36ab8d112a6b4dc",
+      "bytes": 5820
+    },
+    "UniversalMatchingStar.lean": {
+      "sha256": "45d43d0f9307f7b4016a3e3c52eb70478e37ec497400250e4651d4e0eb893016",
+      "bytes": 6939
+    },
+    "ConnectedMatchingSupport.lean": {
+      "sha256": "7c6f95e0c1998efe8466006c03163918a936edee1c0ea6b969f77665f96054e0",
+      "bytes": 2966
+    },
+    "MatchingInduceSupport.lean": {
+      "sha256": "5ea21622ea11bec211bff27650e72d0e6e35e552a512dbd8871dba6f3172be82",
+      "bytes": 1932
+    },
+    "ConnectedMatchingModify.lean": {
+      "sha256": "907046c63a41b9a8830b3577eabd568909a8c6a268b4994a90bc865a615868a5",
+      "bytes": 4481
+    },
+    "ConnectedMatchingComponents.lean": {
+      "sha256": "cd6f52d9357c1e822ad9ff83a6248418a83f24f9c2fff4f19cbb2df584d21bcd",
+      "bytes": 2973
+    },
+    "LetzterStarCuts.lean": {
+      "sha256": "50a31f829370316498da6ca838e413f0642c6b0f8f04fe80e6d21743fd8e40ae",
+      "bytes": 5462
+    },
+    "FiniteMatchingCover.lean": {
+      "sha256": "923595bd5808def64797ce893568309d2f474ef2437b199611b1e3a1cca080bd",
+      "bytes": 8231
+    },
+    "BipartiteComponentRectangle.lean": {
+      "sha256": "520b30b2d93563fe2fe142ba674f48121065f8ee425b2970d602e7b3e6ac3cf8",
+      "bytes": 2793
+    },
+    "BipartiteConnectedMatching.lean": {
+      "sha256": "234ba69e85cc7bf4acf46a34857be0fb5d8b247d3ad7ccdfda6f3a37d7c9fbb8",
+      "bytes": 5517
+    },
+    "BipartiteExactClassification.lean": {
+      "sha256": "42da404059ddc29f2c24b743909a9ac6a03cbb89801dc8eefc64d864660b034b",
+      "bytes": 14176
+    }
+  }
+}

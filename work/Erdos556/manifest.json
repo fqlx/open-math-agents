@@ -34,5 +34,23 @@
     "sha256": "b68a8f55e0933ff4547961f331f6da491904b624f5b658a49dcd9dfe687b0fc6",
     "bytes": 7735,
     "validation": "Lean4.33.1 kernel checked; propext, Classical.choice, Quot.sound only"
+  },
+  {
+    "file": "FourBlockRestricted.lean",
+    "sha256": "2f19d4e61a094dd5fb60bea6505ce8346a08f0673eb361650a9e3e97a8284e2f",
+    "bytes": 4931,
+    "validation": "Lean4.33.1 kernel checked; propext, Classical.choice, Quot.sound only"
+  },
+  {
+    "file": "EC3SubsetSelection.lean",
+    "sha256": "92477dde4a77ca7151eabf495e5e7b6166b97a19009abaad0c2cac62087b9fba",
+    "bytes": 1790,
+    "validation": "Lean4.33.1 kernel checked; propext, Classical.choice, Quot.sound only"
+  },
+  {
+    "file": "EC3DenseJoinProof.lean",
+    "sha256": "972e143e040540d22d022bac4e402b7faf79f23d09a7b9e4cf10307540c6b0ab",
+    "bytes": 12524,
+    "validation": "Lean4.33.1 kernel checked; propext, Classical.choice, Quot.sound only"
   }
 ]

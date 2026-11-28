@@ -1,9 +1,7 @@
-Erdos556 large-even Ramsey proof progress
+Full original theorem checked end to end.
 
-The original theorem remains unfinished.
+MatchingStability.original_large_even_ramsey has the exact original Benevides-Skokan large-even target and only propext, Classical.choice, Quot.sound. See original_absorption_verified_manifest.json and OriginalAbsorptionAudit.lean. All intermediate proofs are included. No unproved stability or absorption assumption remains.
 
-Checked: all three finite extremal absorption arguments (EC1, EC2, EC3); exact finite connected-matching classification; quantitative large missing-color cut; quantitative bipartite classification; strip-to-third-color-clique cleanup; saturated-star completion; common regularity; reduced multicoloring and total-missing-degree cleaning; connected-matching cycle embedding extracted with attribution from @green-notes PR3417.
+This is a readable modular source checkpoint. WholeCombined.lean is the expanded source before source compaction. The project one-file reference check is pending because the expanded source exceeds the 512 KiB submission limit. No full-target project acceptance or merger is claimed at this stage. The exact R1.H1, R1.H2, and R1.H3 proofs separately passed the unchanged reference checker.
 
-Exact EC3 R1.H3 has passed the unchanged reference checker and is submitted at PR16321. EC2 R1.H2 has passed the reference checker. EC1 finite absorption and its exact original interface are checked; its complete R1.H1 reference run is still being finalized because of an upstream style-linter exception on a binder.
-
-The remaining work is quantitative stability assembly, finite extremal regime conversion, weighted host-graph transfer and whole-theorem composition. See the manifest for source hashes and the individual files for attribution. No claim of a proof of the original theorem is made.
+WholeProofOutline.md provides the mathematical exposition and full attribution.

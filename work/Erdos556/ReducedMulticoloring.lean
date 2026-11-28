@@ -54,6 +54,25 @@ theorem missing_degree_sum_eq [Fintype I] [DecidableEq I]
   classical
   simp only [Finset.card_eq_sum_ones, Finset.sum_filter, Fintype.sum_prod_type]
 
+theorem missing_sum_le_bad [Fintype I] [DecidableEq I]
+    (c : Fin 3 → SimpleGraph V) [∀ k, DecidableRel (c k).Adj]
+    (parts : I → Finset V) (η d : ℝ) (hd : d ≤ 1 / 3)
+    (bad : Finset (I × I))
+    (hgood : ∀ u v, u ≠ v → (u,v) ∉ bad →
+      (∀ j, (c j).IsUniform η (parts u) (parts v)) ∧
+      ∃ j, (1 / 3 : ℚ) ≤ (c j).edgeDensity (parts u) (parts v)) :
+    (∑ u : I, (univ.filter (fun v => u ≠ v ∧
+      ∀ k, ¬ (graph c parts η d k).Adj u v)).card) ≤ bad.card := by
+  classical
+  rw [← missing_degree_sum_eq]
+  apply card_le_card
+  intro e he
+  obtain ⟨_,hne,hno⟩ := mem_filter.mp he
+  by_contra hbad
+  obtain ⟨hr,hdense⟩ := hgood e.1 e.2 hne hbad
+  obtain ⟨k,hk⟩ := edge_of_good_pair c parts η d hd hne hr hdense
+  exact hno k hk
+
 /-- All missing reduced pairs belong to the one exceptional set supplied by
 simultaneous regularity. This is a count of ordered pairs. -/
 theorem missing_pairs_le
@@ -137,3 +156,4 @@ end ReducedMulticoloring
 
 #print axioms ReducedMulticoloring.jointly_regular_missing_sum
 #print axioms ReducedMulticoloring.exclusive_density
+#print axioms ReducedMulticoloring.missing_sum_le_bad

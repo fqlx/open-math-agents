@@ -1,0 +1,624 @@
+{
+  "target": "Erdos556.erdos_556.variants.benevides_skokan_large_even",
+  "status": "Assembled source; exact reference check required before a full proof is claimed.",
+  "modules": [
+    {
+      "name": "EC1Pattern",
+      "path": "/workspace/scratch/9eb232292519/EC1Pattern.lean",
+      "sha256": "6d2b5c518188183f19c5e7fcd167c9c7d671e3f1f841013a2fd5a8f7b4cf6e50"
+    },
+    {
+      "name": "EC1Parameters",
+      "path": "/workspace/scratch/9eb232292519/EC1Parameters.lean",
+      "sha256": "b9aaeccabcf588d170d114a0c46b36ff40fae6c0a824d4ad3e7874001bf6c1ab"
+    },
+    {
+      "name": "EC1OriginalInterface",
+      "path": "/workspace/scratch/9eb232292519/EC1OriginalInterface.lean",
+      "sha256": "336d358bcd2b5ce3832e185b1cee3ec721f135bab54998bb76f0b0f896c17ab1"
+    },
+    {
+      "name": "OriginalAbsorptionStatements",
+      "path": "/workspace/scratch/9eb232292519/OriginalAbsorptionStatements.lean",
+      "sha256": "cb750da1a55e2f13358dde7101842092349f93aa0998f2588911a9f04e6bb39e"
+    },
+    {
+      "name": "QuantitativeThreeColourCore",
+      "path": "/workspace/scratch/9eb232292519/QuantitativeThreeColourCore.lean",
+      "sha256": "c6252564c5b99262e78e4a22b78f1f5e8fd1d124a998df495f6d23a4f6253004"
+    },
+    {
+      "name": "FinitePartitionExtension",
+      "path": "/workspace/scratch/9eb232292519/FinitePartitionExtension.lean",
+      "sha256": "3abdb9ac8b8009fff2e6ba7f85efd7ae5051d886487fa6598bac4d00eed3bb51"
+    },
+    {
+      "name": "FiniteExtremalPatterns",
+      "path": "/workspace/scratch/9eb232292519/FiniteExtremalPatterns.lean",
+      "sha256": "e950b501879fd304377db758cac527dcdde7a82eb565c393fae7b2ca1819f188"
+    },
+    {
+      "name": "BlockAbsorptionInterface",
+      "path": "/workspace/scratch/9eb232292519/BlockAbsorptionInterface.lean",
+      "sha256": "8135da5627f1909bb70c00c9436640ea0b37d6f560139ca3a49f94e8c1dc489c"
+    },
+    {
+      "name": "CommonRegularity",
+      "path": "/workspace/scratch/9eb232292519/CommonRegularity.lean",
+      "sha256": "83a535209ee00f670d22eb4bc572670febc20b14150d2991eacef2824676201c"
+    },
+    {
+      "name": "ReducedMulticoloring",
+      "path": "/workspace/scratch/9eb232292519/ReducedMulticoloring.lean",
+      "sha256": "d5d87cf540d1e08192a2cdee0989431a506ada403180f640cdf9734cc03a19e0"
+    },
+    {
+      "name": "FourBlockExtremalGeometry",
+      "path": "/workspace/scratch/9eb232292519/FourBlockExtremalGeometry.lean",
+      "sha256": "385af628d7b2216ccfcbdb6b112ce544e187b7f55bb880e213106c025c1d7261"
+    },
+    {
+      "name": "FiniteRegimeArithmetic",
+      "path": "/workspace/scratch/9eb232292519/FiniteRegimeArithmetic.lean",
+      "sha256": "3d69fd04f723f18066d8a1e3c8cdd0c02ed87765257fef091db270b6fa3c7f12"
+    },
+    {
+      "name": "EssentialVertex",
+      "path": "/workspace/scratch/9eb232292519/EssentialVertex.lean",
+      "sha256": "69dc623e3dae58a927af18ad99cf1c8d6b5c7606c2851a980fed79d57c73f70d"
+    },
+    {
+      "name": "MatchingTrimming",
+      "path": "/workspace/scratch/9eb232292519/MatchingTrimming.lean",
+      "sha256": "d28724bb962b9981e0f30b9fc1809408f5278615252ede83d251f330a909d9c6"
+    },
+    {
+      "name": "FiniteMatchingCover",
+      "path": "/workspace/scratch/9eb232292519/FiniteMatchingCover.lean",
+      "sha256": "923595bd5808def64797ce893568309d2f474ef2437b199611b1e3a1cca080bd"
+    },
+    {
+      "name": "ConnectedMatchingSupport",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingSupport.lean",
+      "sha256": "7c6f95e0c1998efe8466006c03163918a936edee1c0ea6b969f77665f96054e0"
+    },
+    {
+      "name": "BipartiteConnectedMatching",
+      "path": "/workspace/scratch/9eb232292519/BipartiteConnectedMatching.lean",
+      "sha256": "234ba69e85cc7bf4acf46a34857be0fb5d8b247d3ad7ccdfda6f3a37d7c9fbb8"
+    },
+    {
+      "name": "ConnectedMatchingBridges",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingBridges.lean",
+      "sha256": "03af4f950e9bd4667de6b1ed6bb8b512ec08437086b4fc45ff271ad4eb814c3e"
+    },
+    {
+      "name": "StripCliqueCleanup",
+      "path": "/workspace/scratch/9eb232292519/StripCliqueCleanup.lean",
+      "sha256": "cc8c2d9659a8afef8b96f948fa5c4251a46871a16cb202517b08fa11d696cdaa"
+    },
+    {
+      "name": "StripCliqueQuantitative",
+      "path": "/workspace/scratch/9eb232292519/StripCliqueQuantitative.lean",
+      "sha256": "68cddf6b8248846a8b1ee1bfa2abe3b3503ff294c9dda393a3dfc94518233a55"
+    },
+    {
+      "name": "StripCliqueExclusive",
+      "path": "/workspace/scratch/9eb232292519/StripCliqueExclusive.lean",
+      "sha256": "5c3f64c01431a09813521c94712f5d54537b662af26df86b6d28b8281a146e9a"
+    },
+    {
+      "name": "FourCoreExtremal",
+      "path": "/workspace/scratch/9eb232292519/FourCoreExtremal.lean",
+      "sha256": "dcd77f2994ff0f2a3e65c6d4453dc109b2a06e1983d93727486faec2761ee41c"
+    },
+    {
+      "name": "CliqueExtremalEC2",
+      "path": "/workspace/scratch/9eb232292519/CliqueExtremalEC2.lean",
+      "sha256": "09348f2bfdec9fa11ad616f3a9ccc0c315402412a86f930c7935c5da08edb7b1"
+    },
+    {
+      "name": "BipartiteComponentRectangle",
+      "path": "/workspace/scratch/9eb232292519/BipartiteComponentRectangle.lean",
+      "sha256": "520b30b2d93563fe2fe142ba674f48121065f8ee425b2970d602e7b3e6ac3cf8"
+    },
+    {
+      "name": "BipartiteExactClassification",
+      "path": "/workspace/scratch/9eb232292519/BipartiteExactClassification.lean",
+      "sha256": "42da404059ddc29f2c24b743909a9ac6a03cbb89801dc8eefc64d864660b034b"
+    },
+    {
+      "name": "ConnectedMatchingCore",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingCore.lean",
+      "sha256": "fd8f760fece3a942c8803db971ff51539c30a94ca3b12f37062980b3d3512eea"
+    },
+    {
+      "name": "SaturatedStar",
+      "path": "/workspace/scratch/9eb232292519/SaturatedStar.lean",
+      "sha256": "ac010b367e8a8b45326be37c4919747aa2b93c23839e737f8c22056f7c5e8830"
+    },
+    {
+      "name": "UniversalMatchingStar",
+      "path": "/workspace/scratch/9eb232292519/UniversalMatchingStar.lean",
+      "sha256": "33ae86a52e6def88b951c2dab914ab984927f483e291c73c7932f8a98f6b19b7"
+    },
+    {
+      "name": "ConnectedMatchingDeletion",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingDeletion.lean",
+      "sha256": "de49b289692b1a98609e59b22fd342634439c43d2294633db4754c15b58966cc"
+    },
+    {
+      "name": "ConnectedMatchingBalancedCut",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingBalancedCut.lean",
+      "sha256": "2ac63eadbfa1d536f849df0585187f324320a5a70eed6b4c77b43bc26e203ce4"
+    },
+    {
+      "name": "FourBlockAugmentation",
+      "path": "/workspace/scratch/9eb232292519/FourBlockAugmentation.lean",
+      "sha256": "da6d98b85bef043112b9f47c8d02eb98151347b555676e0309efd4a88628ffe9"
+    },
+    {
+      "name": "FiniteConnectedMatchingClassification",
+      "path": "/workspace/scratch/9eb232292519/FiniteConnectedMatchingClassification.lean",
+      "sha256": "7ffbc233b67f9e2c5a46b09cdb1377d7cdeef613a39e1a62267345f7f0e3fff8"
+    },
+    {
+      "name": "LargeMissingCut",
+      "path": "/workspace/scratch/9eb232292519/LargeMissingCut.lean",
+      "sha256": "c15d84e3c8cdf1136a72abde33d16afce134a21ca9f6bdbe598b608bff892cdb"
+    },
+    {
+      "name": "RepeatedCMDeletion",
+      "path": "/workspace/scratch/9eb232292519/RepeatedCMDeletion.lean",
+      "sha256": "fc9877925583c0d3e8a2a10181ff87764d0d866e608d4e953b6afb0b8672a2af"
+    },
+    {
+      "name": "QuantitativeBipartiteCore",
+      "path": "/workspace/scratch/9eb232292519/QuantitativeBipartiteCore.lean",
+      "sha256": "8decb45aa60112a5eb34cfb69a0e12863f2674109199259a1c7d009e2a67ee38"
+    },
+    {
+      "name": "BipartiteMatchingAppend",
+      "path": "/workspace/scratch/9eb232292519/BipartiteMatchingAppend.lean",
+      "sha256": "a38508d3860b49f2167fad05fd58d5007cbf52506b150bd13f1c061ab2483cfa"
+    },
+    {
+      "name": "QuantitativeBipartiteStrip",
+      "path": "/workspace/scratch/9eb232292519/QuantitativeBipartiteStrip.lean",
+      "sha256": "d382393d0a970309f4155f251b654e80d68deff1c33dee320d3305d5a1682c3a"
+    },
+    {
+      "name": "QuantitativeBipartiteClassification",
+      "path": "/workspace/scratch/9eb232292519/QuantitativeBipartiteClassification.lean",
+      "sha256": "3d1b5ac5ef2beb85cd222c0aab8ac740cfd213a63fc1069aa5695a07bb5d45bb"
+    },
+    {
+      "name": "RectangleThirdColour",
+      "path": "/workspace/scratch/9eb232292519/RectangleThirdColour.lean",
+      "sha256": "4708815198ae5094fe3d5f93be51ad514d99eaac0a82010bb6f29f3996565e80"
+    },
+    {
+      "name": "QuantitativeCompleteClassification",
+      "path": "/workspace/scratch/9eb232292519/QuantitativeCompleteClassification.lean",
+      "sha256": "3ab9135903add8e4bc8ba3eeada8677771c0bb0fc2ddead3e1b7e246ffae00f6"
+    },
+    {
+      "name": "FiniteExtremalStability",
+      "path": "/workspace/scratch/9eb232292519/FiniteExtremalStability.lean",
+      "sha256": "a46e403680c9d11449a349e806d442a1665e7f8d856e9167c5d0acfe8cba833d"
+    },
+    {
+      "name": "StabilityNumerics",
+      "path": "/workspace/scratch/9eb232292519/StabilityNumerics.lean",
+      "sha256": "b9b4d45b534c4ac7c2d3369652ea6da285a3377acc57bb3cc8e877ac675813b6"
+    },
+    {
+      "name": "TransferParameters",
+      "path": "/workspace/scratch/9eb232292519/TransferParameters.lean",
+      "sha256": "35ce7d6f36f1b2fc0ef58f4d0e651cac0254e54979b26df5d139137954903162"
+    },
+    {
+      "name": "HostReducedData",
+      "path": "/workspace/scratch/9eb232292519/HostReducedData.lean",
+      "sha256": "c51a05b61ae5ee16899897b4cee8bbb334ec0dd1fe77d4d8187c25abfac24209"
+    },
+    {
+      "name": "MatchingInduceSupport",
+      "path": "/workspace/scratch/9eb232292519/MatchingInduceSupport.lean",
+      "sha256": "5ea21622ea11bec211bff27650e72d0e6e35e552a512dbd8871dba6f3172be82"
+    },
+    {
+      "name": "ConnectedMatchingModify",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingModify.lean",
+      "sha256": "907046c63a41b9a8830b3577eabd568909a8c6a268b4994a90bc865a615868a5"
+    },
+    {
+      "name": "ConnectedMatchingSaturated",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingSaturated.lean",
+      "sha256": "93c526f591755105afadeb7aabc56790a1d5d1c2ac48353929318f1189adfa3c"
+    },
+    {
+      "name": "MatchingStarLabels",
+      "path": "/workspace/scratch/9eb232292519/MatchingStarLabels.lean",
+      "sha256": "2aafe6a0e2eecaf5669e3c30d59c98edaa1cbfb81a18b1047f436ae15f39ce45"
+    },
+    {
+      "name": "ConnectedMatchingStarLabels",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingStarLabels.lean",
+      "sha256": "12e2b8c8ca2d9cc792109fdd9cf3004ca7c134c33aa59e6311cc0ffcae2eee89"
+    },
+    {
+      "name": "ConnectedMatchingComponents",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingComponents.lean",
+      "sha256": "cd6f52d9357c1e822ad9ff83a6248418a83f24f9c2fff4f19cbb2df584d21bcd"
+    },
+    {
+      "name": "ConnectedMatchingCompletionLabels",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingCompletionLabels.lean",
+      "sha256": "b3544ed58c905a8513f93e3c96eb652bcc0661eeedd156342215b4053202e06a"
+    },
+    {
+      "name": "LetzterQuarterCut",
+      "path": "/workspace/scratch/9eb232292519/LetzterQuarterCut.lean",
+      "sha256": "ba111a047765b82dcf75fb2f962ac8a624ca9e21b290ea6ffe6b7483559ea86c"
+    },
+    {
+      "name": "LetzterStarCuts",
+      "path": "/workspace/scratch/9eb232292519/LetzterStarCuts.lean",
+      "sha256": "9cc34925233607ca9c69d1d9d8f3d7befbc3910da063ac380bed02e2d4912156"
+    },
+    {
+      "name": "LetzterCompletion",
+      "path": "/workspace/scratch/9eb232292519/LetzterCompletion.lean",
+      "sha256": "4de82231c60972763cd2292e89a3637fc4c55ecc879144947879d359ec229764"
+    },
+    {
+      "name": "ConnectedMatchingCompletion",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingCompletion.lean",
+      "sha256": "c3eda88e7c125d4aa294382cff5e01d3905901d602e82a40b3f30459b3034659"
+    },
+    {
+      "name": "MissingDegreeCleaning",
+      "path": "/workspace/scratch/9eb232292519/MissingDegreeCleaning.lean",
+      "sha256": "b83cec1a2ed2a841d03ce06bf863cccb8449ee541c4bf444b97fd0482544e8c0"
+    },
+    {
+      "name": "ReducedCoreClassification",
+      "path": "/workspace/scratch/9eb232292519/ReducedCoreClassification.lean",
+      "sha256": "39e6d15046da7c76add8da1ae0e12578df49af11d378742010236622b629e362"
+    },
+    {
+      "name": "ReducedDegreeRounding",
+      "path": "/workspace/scratch/9eb232292519/ReducedDegreeRounding.lean",
+      "sha256": "c1ee18e74857850dd969cf12acfb8888973f9851be9100c4d67d8f21ee1f0a9d"
+    },
+    {
+      "name": "IndexedCommonRegularity",
+      "path": "/workspace/scratch/9eb232292519/IndexedCommonRegularity.lean",
+      "sha256": "65d60720380d3e8c54093bd4aa8bb5722c2b89f7f21d7942a9dae39d762524a4"
+    },
+    {
+      "name": "ConnectedMatchingEmbedding",
+      "path": "/workspace/scratch/9eb232292519/ConnectedMatchingEmbedding.lean",
+      "sha256": "c75545078cf79d816d88b5694c1f13464ec5ddddc7611598f74a87609cdd7820"
+    },
+    {
+      "name": "ReducedHostExistence",
+      "path": "/workspace/scratch/9eb232292519/ReducedHostExistence.lean",
+      "sha256": "a852199e37715850913894f43a4cae39de1eb76ff5841787821fe0c323ffea73"
+    },
+    {
+      "name": "RegularityDensityTransfer",
+      "path": "/workspace/scratch/9eb232292519/RegularityDensityTransfer.lean",
+      "sha256": "c5325000dad26d044775f925c58fe1495f29d1d0d072455699e5e3137c3328dc"
+    },
+    {
+      "name": "IndexedDensityTransfer",
+      "path": "/workspace/scratch/9eb232292519/IndexedDensityTransfer.lean",
+      "sha256": "531be953ce2292b18e9153417661f9992e4c3c3e9d9503d5903a3ec981bacb32"
+    },
+    {
+      "name": "ExclusiveDensityTransfer",
+      "path": "/workspace/scratch/9eb232292519/ExclusiveDensityTransfer.lean",
+      "sha256": "734dececbe0efc4f444ae13656583fcb0311e594dc5055ad1f5a8055be9a7430"
+    },
+    {
+      "name": "HostBlockLifting",
+      "path": "/workspace/scratch/9eb232292519/HostBlockLifting.lean",
+      "sha256": "a9ab037dd1d8141826df388b3f17077b1130b8a686fdc058697321d910611beb"
+    },
+    {
+      "name": "LiftedExclusiveDensity",
+      "path": "/workspace/scratch/9eb232292519/LiftedExclusiveDensity.lean",
+      "sha256": "29c91a3c6b01caa15a2f5992469b4ca5218a2f8eab94eaa9ca089496145984ad"
+    },
+    {
+      "name": "HostBlockSizeTransfer",
+      "path": "/workspace/scratch/9eb232292519/HostBlockSizeTransfer.lean",
+      "sha256": "beecfc9d189843b52e80922198a5130050458f052a7934e2a3ff5534094185d6"
+    },
+    {
+      "name": "HostBlockErrorBudgets",
+      "path": "/workspace/scratch/9eb232292519/HostBlockErrorBudgets.lean",
+      "sha256": "da72a357052684a97008fd62188fc3cd9615d7f3596a56f3532e5e9c35e1fb7e"
+    },
+    {
+      "name": "HostExtremalTransfer",
+      "path": "/workspace/scratch/9eb232292519/HostExtremalTransfer.lean",
+      "sha256": "61c3f111079557f8976f24e150e45ea535e43be7e7938295390adf76a8c42801"
+    },
+    {
+      "name": "UpperFromAbsorptions",
+      "path": "/workspace/scratch/9eb232292519/UpperFromAbsorptions.lean",
+      "sha256": "b6b010c5edc0a98ed4825af133b6f8d1793ba14c9740cbad6b81d0c0be0b8447"
+    },
+    {
+      "name": "OMAReductions.R_Erdos556_erdos_556_variants_benevides_skokan_large_even_R1",
+      "path": "/workspace/scratch/9eb232292519/open-math-agents/reductions/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.lean",
+      "sha256": "d1cefcf94d41774526ebfbe98efc1246a2134e2ff23a7512a3a6746a475daf8f"
+    },
+    {
+      "name": "EC1Cleaning",
+      "path": "/workspace/scratch/9eb232292519/EC1Cleaning.lean",
+      "sha256": "2262194a537f067961e21fd8168fb91183cba7dcc9d8bd6ff2236b92c2ecc46f"
+    },
+    {
+      "name": "FourBlockPathSupport",
+      "path": "/workspace/scratch/9eb232292519/FourBlockPathSupport.lean",
+      "sha256": "4617b57283c94e1881329f00c7d1809cde49ceae385d834a745aadebdc517f61"
+    },
+    {
+      "name": "EC1DensePaths",
+      "path": "/workspace/scratch/9eb232292519/EC1DensePaths.lean",
+      "sha256": "c555a0c757cd45179990a862de7d81da8cf44b4fa5cfbd348a168c48ef5522cb"
+    },
+    {
+      "name": "MatchingSplice",
+      "path": "/workspace/scratch/9eb232292519/MatchingSplice.lean",
+      "sha256": "007519b6f693bf086d03f8f6ddee3c9105febb366faaa4d3a6f7a14aabd55bbf"
+    },
+    {
+      "name": "EC1PathUnits",
+      "path": "/workspace/scratch/9eb232292519/EC1PathUnits.lean",
+      "sha256": "e200a692fe32810c7c0fb10795735e575277e0232d8f06a73acc61d26b91d8d1"
+    },
+    {
+      "name": "EC1CrossEdges",
+      "path": "/workspace/scratch/9eb232292519/EC1CrossEdges.lean",
+      "sha256": "4da2fd90cc9a080233801a021cf15bc26370103d3a751ae27e9b16c0da4a6846"
+    },
+    {
+      "name": "EC1ExactCores",
+      "path": "/workspace/scratch/9eb232292519/EC1ExactCores.lean",
+      "sha256": "cfcc9409677920ecec42d5206fd02b814375066ad8672752ff8086f70667f12e"
+    },
+    {
+      "name": "EC1CoreReduction",
+      "path": "/workspace/scratch/9eb232292519/EC1CoreReduction.lean",
+      "sha256": "a651d1e2378a1e8e44855563b694094998de6c0230d5907c98c3734d96dad327"
+    },
+    {
+      "name": "EC1OddPaths",
+      "path": "/workspace/scratch/9eb232292519/EC1OddPaths.lean",
+      "sha256": "541fa5f54036abc2097a61b6ce75ad23b581bc572aa7ed0d0b30c2ce22b7c12c"
+    },
+    {
+      "name": "EC1PathHubs",
+      "path": "/workspace/scratch/9eb232292519/EC1PathHubs.lean",
+      "sha256": "65a31e2b59a4e8e4cd73e7070e2b1688d8a03468344cf72d19afe4dc2b3c9c23"
+    },
+    {
+      "name": "EC1SpecialVertices",
+      "path": "/workspace/scratch/9eb232292519/EC1SpecialVertices.lean",
+      "sha256": "475118bbb27854cdc273de84a9f5a60e451ad3b26dbd707b3fd03b587124e928"
+    },
+    {
+      "name": "EC1HubTypes",
+      "path": "/workspace/scratch/9eb232292519/EC1HubTypes.lean",
+      "sha256": "f08377d8b4c775e2ee292285cfda957aba3bc80a4e71c8d3e4285ad380a1c2ae"
+    },
+    {
+      "name": "EC1TerminalCertificates",
+      "path": "/workspace/scratch/9eb232292519/EC1TerminalCertificates.lean",
+      "sha256": "38f0e89bba08e1f22a13ece489f0c8f3686e03b666b48fd378c7a3364711b71b"
+    },
+    {
+      "name": "EC1DegreeTypes",
+      "path": "/workspace/scratch/9eb232292519/EC1DegreeTypes.lean",
+      "sha256": "f70d60a5847e18d932cc30b5e1d8c85e0641c725ca912f20c15bdc6a256dd5c8"
+    },
+    {
+      "name": "EC1RegularPartition",
+      "path": "/workspace/scratch/9eb232292519/EC1RegularPartition.lean",
+      "sha256": "a25d22fcc9b94164e2a14b7d5435da64e74b77bacc6d753d697618249dae59b1"
+    },
+    {
+      "name": "EC1NeighborPairs",
+      "path": "/workspace/scratch/9eb232292519/EC1NeighborPairs.lean",
+      "sha256": "761556241108a6c0b96a7ad27f54d623964489f70d262f867ffa9666e7d8ce01"
+    },
+    {
+      "name": "EC1BilateralPacking",
+      "path": "/workspace/scratch/9eb232292519/EC1BilateralPacking.lean",
+      "sha256": "34a88ab455d7b67d6d19a3ba8422e055c0bd6ed1abc4b6ae51c752a07d4c2472"
+    },
+    {
+      "name": "EC1PackedSlots",
+      "path": "/workspace/scratch/9eb232292519/EC1PackedSlots.lean",
+      "sha256": "f734354543d336f027541eb935280ea1dfea2e20c58d40cf59a06235fb6ff82d"
+    },
+    {
+      "name": "EC1PackedCycle",
+      "path": "/workspace/scratch/9eb232292519/EC1PackedCycle.lean",
+      "sha256": "1431d7a496ad198b3f55524084a52a3601a76edc5cfc706c76efb2df97a6a9ac"
+    },
+    {
+      "name": "EC1ExceptionPacking",
+      "path": "/workspace/scratch/9eb232292519/EC1ExceptionPacking.lean",
+      "sha256": "b82b63f7c973efe8cf39f9c0abb72fea99e52a5c4eef5e70cd48fbed5590a8e2"
+    },
+    {
+      "name": "EC1GraphPacking",
+      "path": "/workspace/scratch/9eb232292519/EC1GraphPacking.lean",
+      "sha256": "f8e94a2ba41f9a1167d92d5cca52af96c186ea5268365ec9c7b6ff8c7c0ab8ef"
+    },
+    {
+      "name": "EC1PartPacking",
+      "path": "/workspace/scratch/9eb232292519/EC1PartPacking.lean",
+      "sha256": "4ee32b941651de0bedaa74f5b4e829fcc6d6f39a5b0ced5c4cc1c043140d2a5a"
+    },
+    {
+      "name": "EC1PathPacking",
+      "path": "/workspace/scratch/9eb232292519/EC1PathPacking.lean",
+      "sha256": "da4e2c364b947320bd864d40469382795c95d93e5bc292cce2d6034083e3949e"
+    },
+    {
+      "name": "EGMinimal",
+      "path": "/workspace/scratch/9eb232292519/EGMinimal.lean",
+      "sha256": "93541ec334e341e885cf99f37ed95c9e155cc1fafec2b8517087db25e999b4a3"
+    },
+    {
+      "name": "EC1CorePaths",
+      "path": "/workspace/scratch/9eb232292519/EC1CorePaths.lean",
+      "sha256": "db6f305a4038b5221f17fd6f477c82d6913cb3dfe2350e263b2fc3a1882afebc"
+    },
+    {
+      "name": "EC1PositiveCase",
+      "path": "/workspace/scratch/9eb232292519/EC1PositiveCase.lean",
+      "sha256": "d3d31e34f0eeff7fda3a991fdd14b063610aa2c474984230dae9e0ac2a1f6409"
+    },
+    {
+      "name": "EC1InternalPaths",
+      "path": "/workspace/scratch/9eb232292519/EC1InternalPaths.lean",
+      "sha256": "f51afe0316988d715597956c8a8da017380680847717953d8e974b2e9f66fe4e"
+    },
+    {
+      "name": "EC1Claim23",
+      "path": "/workspace/scratch/9eb232292519/EC1Claim23.lean",
+      "sha256": "c8c6f7eb1faa40175c01dc7726be1659bc17b57295e83e1062c315886d586ac5"
+    },
+    {
+      "name": "EC1SpecialSets",
+      "path": "/workspace/scratch/9eb232292519/EC1SpecialSets.lean",
+      "sha256": "855b8311275f3b2d0e4b7a1948234956f77c02fbf16d927dd240215b05ab47b5"
+    },
+    {
+      "name": "EC1BalancedPacking",
+      "path": "/workspace/scratch/9eb232292519/EC1BalancedPacking.lean",
+      "sha256": "b70455ee77db6c0241aea2220d71f8d6a3aa5a418673c8732149393276c8e3e9"
+    },
+    {
+      "name": "EC1GreenPacking",
+      "path": "/workspace/scratch/9eb232292519/EC1GreenPacking.lean",
+      "sha256": "69542c2384db7a2706c52b1a164363b1a0566c4c611cab66f0f34eac0a1d0993"
+    },
+    {
+      "name": "EC1CertificatePacking",
+      "path": "/workspace/scratch/9eb232292519/EC1CertificatePacking.lean",
+      "sha256": "05adc3fd4a8abbd97886b501185eb0d5b333d82f6c6d795c11c165f89e38c83e"
+    },
+    {
+      "name": "EC1FiniteTypes",
+      "path": "/workspace/scratch/9eb232292519/EC1FiniteTypes.lean",
+      "sha256": "06431f445635f49900d01f11a23aa8ffe5eb1a5edc4d50b4aa09b77bc57d1b10"
+    },
+    {
+      "name": "EC1FiveExceptions",
+      "path": "/workspace/scratch/9eb232292519/EC1FiveExceptions.lean",
+      "sha256": "e232c78b0946e6325dfb016f5d67bb9c04f6f7fc93ae8204bad52197ac8b388a"
+    },
+    {
+      "name": "EC1BlockCounts",
+      "path": "/workspace/scratch/9eb232292519/EC1BlockCounts.lean",
+      "sha256": "581b178687786a55cb0247bab3e399e9201be05f8bbb5571c3b6211c65d73b4f"
+    },
+    {
+      "name": "EC1SpecialTransport",
+      "path": "/workspace/scratch/9eb232292519/EC1SpecialTransport.lean",
+      "sha256": "82525c4b9684ce02e05e4f941878dc0a625bd1a1dc9571fe91e6a819570ca44a"
+    },
+    {
+      "name": "EC1FourHubs",
+      "path": "/workspace/scratch/9eb232292519/EC1FourHubs.lean",
+      "sha256": "7a6756fdcaa35c25b01fc8081a694dda9601c4ca1bfb40fa922f954b86d8f46a"
+    },
+    {
+      "name": "EC1TerminalCase",
+      "path": "/workspace/scratch/9eb232292519/EC1TerminalCase.lean",
+      "sha256": "7b9f9ca540f3062bed0f44bdb708209bfd14c21613927e3affc782b6817e9da5"
+    },
+    {
+      "name": "EC1Absorption",
+      "path": "/workspace/scratch/9eb232292519/EC1Absorption.lean",
+      "sha256": "c95667ef7a26931bb0c0ae158c1c9c72cb8386ba8fe632989ba28d1e3139e517"
+    },
+    {
+      "name": "EC1AbsorptionOriginal",
+      "path": "/workspace/scratch/9eb232292519/EC1AbsorptionOriginal.lean",
+      "sha256": "ad8f0ade5367aa884c8f85271bd6c4d82c9ea42ab6abf856ffe79ed8a4e020d3"
+    },
+    {
+      "name": "EC2AbsorptionOriginal",
+      "path": "/workspace/scratch/9eb232292519/EC2AbsorptionOriginal.lean",
+      "sha256": "8905eaea491e712432c5610ab1f5f9ed943aba3e291b501b8867b87a20703a6e"
+    },
+    {
+      "name": "EC3AbsorptionOriginal",
+      "path": "/workspace/scratch/9eb232292519/EC3AbsorptionOriginal.lean",
+      "sha256": "a2cb67eafbcaf9465e1ef2133f7de229c56fa5cf35bcedddeba067f0afa1fabb"
+    },
+    {
+      "name": "RamseyFromUpper",
+      "path": "/workspace/scratch/9eb232292519/RamseyFromUpper.lean",
+      "sha256": "47787ddb2662c0c96c133fa89e04a79d30d32598be326fcd5279c90ddb6059ff"
+    },
+    {
+      "name": "WholeSolution",
+      "path": "/workspace/scratch/9eb232292519/WholeSolution.lean",
+      "sha256": "adcce6ebc93066ed29e3f76b6fa5cdbf465f7c5efcc043433faaa9289a0d6523"
+    }
+  ],
+  "external_imports": [
+    "import FormalConjectures.ErdosProblems.\u00ab556\u00bb",
+    "import Mathlib.Algebra.BigOperators.Fin",
+    "import Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+    "import Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "import Mathlib.Combinatorics.Hall.Basic",
+    "import Mathlib.Combinatorics.Hall.Finite",
+    "import Mathlib.Combinatorics.Pigeonhole",
+    "import Mathlib.Combinatorics.SimpleGraph.Basic",
+    "import Mathlib.Combinatorics.SimpleGraph.Bipartite",
+    "import Mathlib.Combinatorics.SimpleGraph.Clique",
+    "import Mathlib.Combinatorics.SimpleGraph.CycleGraph",
+    "import Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+    "import Mathlib.Combinatorics.SimpleGraph.DeleteEdges",
+    "import Mathlib.Combinatorics.SimpleGraph.Hall",
+    "import Mathlib.Combinatorics.SimpleGraph.Hamiltonian",
+    "import Mathlib.Combinatorics.SimpleGraph.Matching",
+    "import Mathlib.Combinatorics.SimpleGraph.Regularity.Lemma",
+    "import Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform",
+    "import Mathlib.Combinatorics.SimpleGraph.Sum",
+    "import Mathlib.Combinatorics.SimpleGraph.Tutte",
+    "import Mathlib.Data.Fin.Tuple.Embedding",
+    "import Mathlib.Data.Finset.Card",
+    "import Mathlib.Data.Finset.Prod",
+    "import Mathlib.Data.Fintype.BigOperators",
+    "import Mathlib.Data.Fintype.EquivFin",
+    "import Mathlib.Data.Fintype.Pi",
+    "import Mathlib.Data.Fintype.Pigeonhole",
+    "import Mathlib.Data.Option.Basic",
+    "import Mathlib.Data.Real.Basic",
+    "import Mathlib.Logic.Equiv.Fin.Rotate",
+    "import Mathlib.Logic.Equiv.Prod",
+    "import Mathlib.Order.Filter.EventuallyConst",
+    "import Mathlib.Order.Interval.Finset.Fin",
+    "import Mathlib.Order.Iterate",
+    "import Mathlib.Order.Preorder.Finite",
+    "import Mathlib.Order.WellFounded",
+    "import Mathlib.SetTheory.Cardinal.NatCard",
+    "import Mathlib.Tactic"
+  ],
+  "lines": 20158,
+  "bytes": 912565,
+  "sha256": "037c7c92204a0e718aa7b43870752d10cb0393faa65b225dadf7e8164e494c88"
+}

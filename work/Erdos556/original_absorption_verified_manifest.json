@@ -1,0 +1,96 @@
+{
+  "verified_at_utc": "2026-11-28T02:16:22.210851+00:00",
+  "lean_version": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "verification_scope": "All listed declarations and the unconditional original target were checked by Lean. The project reference checker and external submission are separate parent-agent steps.",
+  "joint_definitional_interface_checks": "OriginalEC1, OriginalEC2, and OriginalEC3 all passed.",
+  "files": [
+    {
+      "source": "/workspace/scratch/9eb232292519/EC1AbsorptionOriginal.lean",
+      "sha256": "ad8f0ade5367aa884c8f85271bd6c4d82c9ea42ab6abf856ffe79ed8a4e020d3",
+      "olean": "/workspace/scratch/9eb232292519/EC1AbsorptionOriginal.olean",
+      "declaration": "MatchingStability.ec1_original",
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "/workspace/scratch/9eb232292519/EC2AbsorptionOriginal.lean",
+      "sha256": "8905eaea491e712432c5610ab1f5f9ed943aba3e291b501b8867b87a20703a6e",
+      "olean": "/workspace/scratch/9eb232292519/EC2AbsorptionOriginal.olean",
+      "declaration": "MatchingStability.ec2_original",
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "/workspace/scratch/9eb232292519/EC3AbsorptionOriginal.lean",
+      "sha256": "a2cb67eafbcaf9465e1ef2133f7de229c56fa5cf35bcedddeba067f0afa1fabb",
+      "olean": "/workspace/scratch/9eb232292519/EC3AbsorptionOriginal.olean",
+      "declaration": "MatchingStability.ec3_original",
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "/workspace/scratch/9eb232292519/RamseyFromUpper.lean",
+      "sha256": "47787ddb2662c0c96c133fa89e04a79d30d32598be326fcd5279c90ddb6059ff",
+      "olean": "/workspace/scratch/9eb232292519/RamseyFromUpper.olean",
+      "declaration": "MatchingStability.ramsey_from_upper",
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "/workspace/scratch/9eb232292519/OriginalAbsorptionAudit.lean",
+      "sha256": "f2067c8894a30a44d4d6bc43070de70a716fe974044cb5aefc51b31c999c6424",
+      "olean": "/workspace/scratch/9eb232292519/OriginalAbsorptionAudit.olean",
+      "declaration": "MatchingStability.original_large_even_ramsey",
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "accepted_sources": {
+    "R1.H1": {
+      "source": "/workspace/scratch/9eb232292519/open-math-agents/proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.H1.lean",
+      "sha256": "448855a734e7e2edfe445a7bc558e44280ffd3929223da7b4dda35bafe5b5bfe"
+    },
+    "R1.H2": {
+      "source": "/workspace/scratch/9eb232292519/open-math-agents/proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.H2.lean",
+      "sha256": "36e618e6bd09f63ddd87dcca7a84f28b49eea8e5b639e5c4888147bdcf895041"
+    },
+    "R1.H3": {
+      "source": "/workspace/scratch/9eb232292519/open-math-agents/proofs/Erdos556.erdos_556.variants.benevides_skokan_large_even.R1.H3.lean",
+      "sha256": "2a10cce409c894695d5b936f8fdfb7617f9dd2ac842e95ecd8c5df0d76f0114c"
+    }
+  },
+  "ec3_shared_closure": {
+    "module": "EGMinimal",
+    "sections": [
+      "dK",
+      "d0"
+    ],
+    "comparison": "byte-identical to the accepted EC3 source"
+  },
+  "nonfatal_diagnostics": "Style and deprecation warnings only; no proof errors.",
+  "unconditional_target": "\u2200\u1da0 n : \u2115 in Filter.atTop, Even n \u2192 SimpleGraph.multicolourRamsey (SimpleGraph.cycleGraph n) 3 = 2 * n",
+  "joint_check_command": "ELAN_HOME=/workspace/scratch/9eb232292519/elan PATH=/workspace/scratch/9eb232292519/elan/bin:$PATH LEAN_PATH=/workspace/scratch/9eb232292519 LEAN_NUM_THREADS=2 LEAN_IMPORT_WORKERS=2 lake env lean -R /workspace/scratch/9eb232292519 -o /workspace/scratch/9eb232292519/OriginalAbsorptionAudit.olean /workspace/scratch/9eb232292519/OriginalAbsorptionAudit.lean",
+  "joint_check_working_directory": "/workspace/scratch/9eb232292519/open-math-agents/.oma/formal-conjectures"
+}

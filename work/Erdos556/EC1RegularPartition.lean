@@ -104,14 +104,15 @@ theorem exists_regular_partition
     ∃ k, EC1HubTypes.Special c W k v)
   let E := univ.filter (fun v => (∀ i, v ∉ W i) ∧
     ∀ k, ¬ EC1HubTypes.Special c W k v)
-  have hassign (v : V) : Exists (fun i : Fin 4 => v ∈ E → ∀ j, j ≠ i →
-      ((W j).filter (fun w => ¬ (c (EC1Pattern.pairColour i j)).Adj v w)).card ≤ 12) := by
-    by_cases hv : v ∈ E
-    · have h := (mem_filter.mp hv).2
-      obtain ⟨i,hi⟩ := nonspecial_assignment c hcover hunique W hsize v h.1 h.2
-      exact ⟨i,fun _ => hi⟩
-    · exact ⟨0,fun h => (hv h).elim⟩
-  choose f hf using hassign
+  have hassign (v : E) : ∃ i : Fin 4, ∀ j, j ≠ i →
+      ((W j).filter (fun w => ¬ (c (EC1Pattern.pairColour i j)).Adj v w)).card ≤ 12 := by
+    have hv := (mem_filter.mp v.property).2
+    exact nonspecial_assignment c hcover hunique W hsize v hv.1 hv.2
+  choose g hg using hassign
+  let f : V → Fin 4 := fun v => if hv : v ∈ E then g ⟨v,hv⟩ else 0
+  have hf (v : V) (hv : v ∈ E) : ∀ j, j ≠ f v →
+      ((W j).filter (fun w => ¬ (c (EC1Pattern.pairColour (f v) j)).Adj v w)).card ≤ 12 := by
+    simpa only [f, dif_pos hv] using hg ⟨v,hv⟩
   let T : Fin 4 → Finset V := fun i => W i ∪ E.filter (fun v => f v = i)
   have hEout {v : V} (hv : v ∈ E) (i : Fin 4) : v ∉ W i :=
     (mem_filter.mp hv).2.1 i

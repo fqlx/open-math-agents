@@ -1,0 +1,29 @@
+{
+  "source_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13771",
+  "source_author": "@bmander",
+  "mathlib_authors": [
+    "Ya\u00ebl Dillies",
+    "Bhavik Mehta"
+  ],
+  "license": "Apache-2.0",
+  "source_snapshot_sha256": "e1aa29fe74c2414338f4b882612835509f77a31774e7b3c99c824f0e3d7a45b6",
+  "extraction": "Original lines 3 through 436, with outer namespace renamed to CommonRegularity and narrow imports; proof bodies unchanged",
+  "file": "/workspace/scratch/9eb232292519/CommonRegularity.lean",
+  "sha256": "83a535209ee00f670d22eb4bc572670febc20b14150d2991eacef2824676201c",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "validation": "Direct Lean compile exit0 with public theorem axiom audits; no reference-check claim",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "theorems": [
+    "cross_chunk",
+    "cross_energy",
+    "simultaneous_equipartition",
+    "density_sum",
+    "third_uniform",
+    "joint_pairs",
+    "lift_density"
+  ]
+}

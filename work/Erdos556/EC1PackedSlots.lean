@@ -9,7 +9,6 @@ open SimpleGraph Finset
 
 namespace EC1PathUnits
 
-set_option backward.isDefEq.respectTransparency false
 
 def leftUnitLength {b : ℕ} (t l : ℕ) (i : Fin b) : ℕ :=
   if i.val=0 then 2*t else if i.val≤l then 2 else 0

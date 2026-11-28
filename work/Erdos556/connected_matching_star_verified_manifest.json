@@ -1,0 +1,61 @@
+{
+  "validation": "Direct Lean compilation and transitive axiom audits; not a LeftToSolve reference-check verdict",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "author": "@fqlx",
+  "source_options": "No custom options in these four new sources",
+  "support": [
+    "MatchingInduceSupport.lean",
+    "ConnectedMatchingModify.lean",
+    "UniversalMatchingStar.lean",
+    "ConnectedMatchingComponents.lean"
+  ],
+  "files": [
+    {
+      "file": "/workspace/scratch/9eb232292519/ConnectedMatchingSaturated.lean",
+      "sha256": "93c526f591755105afadeb7aabc56790a1d5d1c2ac48353929318f1189adfa3c",
+      "lines": 132,
+      "olean_present": true,
+      "theorems": [
+        "MatchingStability.no_hasCM_of_closed_modification",
+        "MatchingStability.component_maximal_matching_free",
+        "MatchingStability.component_matching_saturated",
+        "MatchingStability.component_matching_star"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/MatchingStarLabels.lean",
+      "sha256": "2aafe6a0e2eecaf5669e3c30d59c98edaa1cbfb81a18b1047f436ae15f39ce45",
+      "lines": 74,
+      "olean_present": true,
+      "theorems": [
+        "MatchingStability.star_leaf_form"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/ConnectedMatchingStarLabels.lean",
+      "sha256": "12e2b8c8ca2d9cc792109fdd9cf3004ca7c134c33aa59e6311cc0ffcae2eee89",
+      "lines": 76,
+      "olean_present": true,
+      "theorems": [
+        "MatchingStability.component_star_representation",
+        "MatchingStability.maximal_no_connected_matching_representation"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/ConnectedMatchingCompletionLabels.lean",
+      "sha256": "b3544ed58c905a8513f93e3c96eb652bcc0661eeedd156342215b4053202e06a",
+      "lines": 63,
+      "olean_present": true,
+      "theorems": [
+        "MatchingStability.exists_saturated_star_multicolouring",
+        "MatchingStability.exists_five_component_multicolouring"
+      ]
+    }
+  ]
+}

@@ -22,7 +22,6 @@ theorem card_neighbors_avoiding_path {V : Type*} [DecidableEq V]
   have h := (card_le_card hsub).trans (card_union_le ..)
   rwa [hQ] at h
 
-set_option backward.isDefEq.respectTransparency false in
 /-- Put designated weak exceptional vertices before the ordinary exceptional
 vertices on both sides, and apply the bilateral packing theorem. -/
 theorem cycle_of_ordered_parts {V : Type*} [DecidableEq V]

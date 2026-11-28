@@ -15,7 +15,6 @@ open SimpleGraph Finset
 
 namespace EC1PathUnits
 
-set_option backward.isDefEq.respectTransparency false in
 /-- Alternate two equally numerous families of disjoint path units. -/
 theorem cycle_of_alternating_path_units {V : Type*} (G : SimpleGraph V)
     {b : ℕ} (L R : Fin b → ℕ)

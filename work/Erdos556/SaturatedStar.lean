@@ -33,7 +33,6 @@ theorem reachable_eq_of_adj_reachable
     | nil => exact SimpleGraph.Reachable.rfl
     | @cons u v w huv p ih => exact (hadj u v huv).trans ih
 
-set_option backward.isDefEq.respectTransparency false in
 theorem tutte_violator_deleted_not_preconnected
     {V : Type*} [Fintype V] (G : SimpleGraph V)
     (heven : Even (Fintype.card V)) (S : Set V) (hS : G.IsTutteViolator S) :
@@ -54,7 +53,6 @@ theorem tutte_violator_deleted_not_preconnected
   have := (odd_ncard_oddComponents K).mp hodd
   exact (Nat.not_odd_iff_even.mpr heven) (hcardK ▸ this)
 
-set_option backward.isDefEq.respectTransparency false in
 theorem universal_vertices_subset_tutte_violator
     {V : Type*} [Fintype V] (G : SimpleGraph V)
     (heven : Even (Fintype.card V)) (S : Set V) (hS : G.IsTutteViolator S) :
@@ -72,7 +70,6 @@ theorem universal_vertices_subset_tutte_violator
   exact (SimpleGraph.Reachable.of_isUniversal x hu).symm.trans
     (SimpleGraph.Reachable.of_isUniversal y hu)
 
-set_option backward.isDefEq.respectTransparency false in
 theorem maximal_perfect_matching_free_star
     {V : Type*} [Fintype V] (G : SimpleGraph V) (hfree : G.IsMatchingFree)
     (hmax : ∀ H : SimpleGraph V, G < H → ∃ M : H.Subgraph, M.IsPerfectMatching) :
@@ -118,8 +115,10 @@ theorem maximal_perfect_matching_free_star
     · exact (y.property.2 hy).elim
     · exact hr
   have hJS : J.IsTutteViolator S := by
-    unfold SimpleGraph.IsTutteViolator at hS ⊢
-    rwa [← odd_components_ncard_eq_of_reachable_eq hreach]
+    have hc := odd_components_ncard_eq_of_reachable_eq hreach
+    change S.ncard < K.oddComponents.ncard at hS
+    change S.ncard < ((⊤ : J.Subgraph).deleteVerts S).coe.oddComponents.ncard
+    exact hS.trans_eq hc
   have hge : J ≤ G := by
     by_contra hn
     obtain ⟨M, hM⟩ := hmax J (lt_of_le_not_ge hle hn)

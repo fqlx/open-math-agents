@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Data.Fintype.Pigeonhole
+import Mathlib.Tactic
 
 /-!
 A finite quarter-cut lemma used in Letzter's completion argument for

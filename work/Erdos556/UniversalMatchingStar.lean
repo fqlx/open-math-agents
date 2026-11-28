@@ -69,7 +69,6 @@ theorem universal_extension_perfect_matching_iff
     rintro x ⟨u, _, rfl⟩ y ⟨w, rfl⟩
     simp [H]
 
-set_option backward.isDefEq.respectTransparency false in
 theorem star_structure_comap_embedding
     {V W : Type*} {G : SimpleGraph V} {H : SimpleGraph W}
     (f : G ↪g H) (S : Set W) (hS : S ⊆ H.universalVerts)
@@ -105,7 +104,6 @@ theorem star_structure_comap_embedding
     have hyD : e y ∈ D.supp := ConnectedComponent.sound hr.symm
     exact e.map_adj_iff.mp (hclique D hxD hyD (e.injective.ne hxy))
 
-set_option backward.isDefEq.respectTransparency false in
 theorem maximal_matching_free_star
     {V : Type*} [Fintype V] (G : SimpleGraph V) (k : ℕ)
     (hsize : 2 * k ≤ Fintype.card V)

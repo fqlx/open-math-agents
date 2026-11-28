@@ -1,0 +1,9 @@
+Erdos556 large-even Ramsey proof progress
+
+The original theorem remains unfinished.
+
+Checked: all three finite extremal absorption arguments (EC1, EC2, EC3); exact finite connected-matching classification; quantitative large missing-color cut; quantitative bipartite classification; strip-to-third-color-clique cleanup; saturated-star completion; common regularity; reduced multicoloring and total-missing-degree cleaning; connected-matching cycle embedding extracted with attribution from @green-notes PR3417.
+
+Exact EC3 R1.H3 has passed the unchanged reference checker and is submitted at PR16321. EC2 R1.H2 has passed the reference checker. EC1 finite absorption and its exact original interface are checked; its complete R1.H1 reference run is still being finalized because of an upstream style-linter exception on a binder.
+
+The remaining work is quantitative stability assembly, finite extremal regime conversion, weighted host-graph transfer and whole-theorem composition. See the manifest for source hashes and the individual files for attribution. No claim of a proof of the original theorem is made.

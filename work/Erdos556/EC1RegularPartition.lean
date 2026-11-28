@@ -104,8 +104,8 @@ theorem exists_regular_partition
     ∃ k, EC1HubTypes.Special c W k v)
   let E := univ.filter (fun v => (∀ i, v ∉ W i) ∧
     ∀ k, ¬ EC1HubTypes.Special c W k v)
-  have hassign (v : V) : ∃ i : Fin 4, v ∈ E → ∀ j, j ≠ i →
-      ((W j).filter (fun w => ¬ (c (EC1Pattern.pairColour i j)).Adj v w)).card ≤ 12 := by
+  have hassign (v : V) : Exists (fun i : Fin 4 => v ∈ E → ∀ j, j ≠ i →
+      ((W j).filter (fun w => ¬ (c (EC1Pattern.pairColour i j)).Adj v w)).card ≤ 12) := by
     by_cases hv : v ∈ E
     · have h := (mem_filter.mp hv).2
       obtain ⟨i,hi⟩ := nonspecial_assignment c hcover hunique W hsize v h.1 h.2

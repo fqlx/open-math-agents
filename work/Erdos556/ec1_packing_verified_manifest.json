@@ -10,13 +10,15 @@
   "author": "@fqlx",
   "support": [
     "MatchingSplice.lean",
-    "FourBlockPathSupport.lean"
+    "FourBlockPathSupport.lean",
+    "EC1TerminalCertificates.lean",
+    "EC1Pattern.lean"
   ],
   "files": [
     {
       "file": "/workspace/scratch/9eb232292519/EC1PathUnits.lean",
-      "sha256": "a632d2b788998ca261cfeb2039f3dee1837be06eb857c9975e5989a24830db14",
-      "lines": 121,
+      "sha256": "e200a692fe32810c7c0fb10795735e575277e0232d8f06a73acc61d26b91d8d1",
+      "lines": 120,
       "olean_present": true,
       "theorems": [
         "EC1PathUnits.cycle_of_path_units"
@@ -33,8 +35,8 @@
     },
     {
       "file": "/workspace/scratch/9eb232292519/EC1BilateralPacking.lean",
-      "sha256": "91db80c856efa21d7e2b8d38f0e0494de4b6a0f77884696e4ec2f9ab847f4278",
-      "lines": 111,
+      "sha256": "34a88ab455d7b67d6d19a3ba8422e055c0bd6ed1abc4b6ae51c752a07d4c2472",
+      "lines": 110,
       "olean_present": true,
       "theorems": [
         "EC1PathUnits.cycle_of_alternating_path_units"
@@ -42,8 +44,8 @@
     },
     {
       "file": "/workspace/scratch/9eb232292519/EC1PackedSlots.lean",
-      "sha256": "21a2882535cf9afa2adfb557eaf6d181cfd14010f90fdec181cf6a23bd0232e9",
-      "lines": 123,
+      "sha256": "f734354543d336f027541eb935280ea1dfea2e20c58d40cf59a06235fb6ff82d",
+      "lines": 122,
       "olean_present": true,
       "theorems": [
         "EC1PathUnits.leftUnitIndex_injective",
@@ -54,8 +56,8 @@
     },
     {
       "file": "/workspace/scratch/9eb232292519/EC1PackedCycle.lean",
-      "sha256": "d3f0859983ccd2e2e5776ddda48d48d5c0ed1b86a14c62ba23a64f61462002cf",
-      "lines": 149,
+      "sha256": "1431d7a496ad198b3f55524084a52a3601a76edc5cfc706c76efb2df97a6a9ac",
+      "lines": 148,
       "olean_present": true,
       "theorems": [
         "EC1PathUnits.cycle_of_bilateral_packed_slots"
@@ -63,12 +65,92 @@
     },
     {
       "file": "/workspace/scratch/9eb232292519/EC1ExceptionPacking.lean",
-      "sha256": "a20cd0c8bfdce673df0ae015d1db4ce4daf4942ce19d75005f59105967426959",
-      "lines": 124,
+      "sha256": "b82b63f7c973efe8cf39f9c0abb72fea99e52a5c4eef5e70cd48fbed5590a8e2",
+      "lines": 127,
       "olean_present": true,
       "theorems": [
         "EC1PathUnits.cycle_of_bilateral_exception_degrees"
       ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1GraphPacking.lean",
+      "sha256": "f8e94a2ba41f9a1167d92d5cca52af96c186ea5268365ec9c7b6ff8c7c0ab8ef",
+      "lines": 57,
+      "olean_present": true,
+      "theorems": [
+        "EC1GraphPacking.ordered_union_embedding"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1PartPacking.lean",
+      "sha256": "4ee32b941651de0bedaa74f5b4e829fcc6d6f39a5b0ced5c4cc1c043140d2a5a",
+      "lines": 100,
+      "olean_present": true,
+      "theorems": [
+        "EC1GraphPacking.card_neighbors_avoiding_path",
+        "EC1GraphPacking.cycle_of_ordered_parts"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1BalancedPacking.lean",
+      "sha256": "b70455ee77db6c0241aea2220d71f8d6a3aa5a418673c8732149393276c8e3e9",
+      "lines": 71,
+      "olean_present": true,
+      "theorems": [
+        "EC1GraphPacking.cycle_of_balanced_parts"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1GreenPacking.lean",
+      "sha256": "69542c2384db7a2706c52b1a164363b1a0566c4c611cab66f0f34eac0a1d0993",
+      "lines": 101,
+      "olean_present": true,
+      "theorems": [
+        "EC1GraphPacking.cycle_of_green_parts_with_path",
+        "EC1GraphPacking.cycle_of_green_parts_of_clique"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1CertificatePacking.lean",
+      "sha256": "05adc3fd4a8abbd97886b501185eb0d5b333d82f6c6d795c11c165f89e38c83e",
+      "lines": 186,
+      "olean_present": true,
+      "theorems": [
+        "EC1CertificatePacking.cycle_of_balanced_certificate",
+        "EC1CertificatePacking.holes_third_colour",
+        "EC1CertificatePacking.cycle_of_green_certificate_witness"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1PathPacking.lean",
+      "sha256": "da4e2c364b947320bd864d40469382795c95d93e5bc292cce2d6034083e3949e",
+      "lines": 102,
+      "olean_present": true,
+      "theorems": [
+        "EC1GraphPacking.cycle_of_path_parts",
+        "EC1GraphPacking.cycle_of_path_parts_of_strong_degrees"
+      ]
+    },
+    {
+      "file": "/workspace/scratch/9eb232292519/EC1FourHubs.lean",
+      "sha256": "7a6756fdcaa35c25b01fc8081a694dda9601c4ca1bfb40fa922f954b86d8f46a",
+      "lines": 112,
+      "olean_present": true,
+      "theorems": [
+        "EC1FourHubs.pair_of_opposite_types",
+        "EC1FourHubs.cycle_of_opposite_type_hubs"
+      ]
     }
-  ]
+  ],
+  "default_options_audit": {
+    "file": "/workspace/scratch/9eb232292519/EC1PackingDefaultAudit.lean",
+    "sha256": "a6b1c6cd716f4497830a4941b27bbd32db6ba4e71c330892d32ec923c0db6b31",
+    "exit_code": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "notes": "All 13 modules flattened into separate sections with no transparency options. Source regeneration exactly matches the checked file. Individual older oleans may predate the option removal; this flattened olean validates the current exact source bodies."
+  }
 }

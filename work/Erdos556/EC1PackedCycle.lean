@@ -9,7 +9,6 @@ open SimpleGraph Finset
 
 namespace EC1PathUnits
 
-set_option backward.isDefEq.respectTransparency false in
 /-- The supplied-pair version of bilateral packing.  The first `2*t+1` entries
 of `p` form one path.  Each exceptional vertex is supplied two consecutive,
 distinct core entries; all remaining core entries become singleton units. -/

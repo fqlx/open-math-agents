@@ -66,7 +66,6 @@ theorem matching_restriction_of_perfect_matching
   refine ⟨N, hN, ?_⟩
   simpa only [Nat.card_coe_set_eq] using Nat.card_le_card_of_injective outside hinj
 
-set_option backward.isDefEq.respectTransparency false in
 theorem tutte_violator_congr_outside
     {V : Type*} [Fintype V] {G H : SimpleGraph V} (S : Set V)
     (h : ∀ x ∉ S, ∀ y ∉ S, G.Adj x y ↔ H.Adj x y) :
@@ -74,10 +73,19 @@ theorem tutte_violator_congr_outside
   have heq : ((⊤ : G.Subgraph).deleteVerts S).coe =
       ((⊤ : H.Subgraph).deleteVerts S).coe := by
     ext x y
-    simpa [Subgraph.coe_adj, Subgraph.deleteVerts_adj, x.property.2, y.property.2]
-      using h x x.property.2 y y.property.2
+    change ((⊤ : G.Subgraph).deleteVerts S).Adj x.val y.val ↔
+      ((⊤ : H.Subgraph).deleteVerts S).Adj x.val y.val
+    constructor
+    · intro hxy
+      exact Subgraph.deleteVerts_adj.mpr ⟨by trivial,x.property.2,by trivial,y.property.2,
+        (h x x.property.2 y y.property.2).mp (Subgraph.deleteVerts_adj.mp hxy).2.2.2.2⟩
+    · intro hxy
+      exact Subgraph.deleteVerts_adj.mpr ⟨by trivial,x.property.2,by trivial,y.property.2,
+        (h x x.property.2 y y.property.2).mpr (Subgraph.deleteVerts_adj.mp hxy).2.2.2.2⟩
+  have hc := congrArg (fun K : SimpleGraph ((⊤ : G.Subgraph).deleteVerts S).verts =>
+    K.oddComponents.ncard) heq
   unfold SimpleGraph.IsTutteViolator
-  rw [heq]
+  exact ⟨fun hs => hs.trans_eq hc,fun hs => hs.trans_eq hc.symm⟩
 
 theorem odd_components_le_one_of_preconnected
     {V : Type*} [Fintype V] (G : SimpleGraph V) (hG : G.Preconnected) :
@@ -112,7 +120,6 @@ theorem universal_extension_matching_free
   simp only [Nat.card_eq_fintype_card] at hsum
   omega
 
-set_option backward.isDefEq.respectTransparency false in
 theorem universal_extension_barrier_meets_original
     {V W : Type*} [Fintype V] [Fintype W] (G : SimpleGraph V)
     (hG : G.Connected) (heven : Even (Fintype.card V + Fintype.card W))
@@ -133,7 +140,12 @@ theorem universal_extension_barrier_meets_original
   have hreach : ∀ x, K.Reachable (old v₀) x := by
     rintro ⟨x, hx⟩
     cases x with
-    | inl v => simpa [old] using (hG v₀ v).map old
+    | inl v =>
+      have he : (⟨Sum.inl v,hx⟩ : ((⊤ : H.Subgraph).deleteVerts S).verts) = old v := by
+        apply Subtype.ext
+        rfl
+      rw [he]
+      exact (hG v₀ v).map old
     | inr w =>
       apply SimpleGraph.Adj.reachable
       exact Subgraph.deleteVerts_adj.mpr
@@ -153,7 +165,6 @@ theorem universal_extension_barrier_meets_original
   have := (odd_ncard_oddComponents K).mp hodd
   exact (Nat.not_odd_iff_even.mpr heven) (hcardK ▸ this)
 
-set_option backward.isDefEq.respectTransparency false in
 theorem exists_essential_vertex
     {V : Type*} [Fintype V] (G : SimpleGraph V) (hG : G.Connected)
     (m : ℕ) (hsize : 2 * m + 2 ≤ Fintype.card V)

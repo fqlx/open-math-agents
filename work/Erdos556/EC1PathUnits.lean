@@ -15,7 +15,6 @@ open SimpleGraph Finset
 
 namespace EC1PathUnits
 
-set_option backward.isDefEq.respectTransparency false in
 /-- Concatenate a cyclic sequence of disjoint, nonempty path units.  Singleton
 units are allowed.  The only edges needed between units join each last vertex
 to the first vertex of the next unit. -/

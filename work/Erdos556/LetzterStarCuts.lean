@@ -1,4 +1,6 @@
 import LetzterQuarterCut
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.Combinatorics.Pigeonhole
 
 /-!
 The bounded-type part of Letzter's completion argument, separated from

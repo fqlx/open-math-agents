@@ -10,7 +10,6 @@ open SimpleGraph Finset
 
 namespace EC1PathUnits
 
-set_option backward.isDefEq.respectTransparency false in
 /-- Pack exceptional vertices on both sides of a complete join.  The selected
 core vertices have capacities `b+l+2*t` and `b+k`; a path of `2*t` edges on the
 first side balances the two sizes.  Each exceptional vertex needs only its
@@ -61,18 +60,22 @@ theorem cycle_of_bilateral_exception_degrees {V : Type*} [DecidableEq V]
   have hq_mem (i) : q i∈B := (qB i).property
   have p_P (i : Fin (2*t+1)) :
       p ⟨i.val,by have := i.isLt; omega⟩=P i := by
-    have he := congrArg Subtype.val (hpA (Fin.castAdd (2*l) i))
+    have he := hpA (Fin.castAdd (2*l) i)
     have hidx : Fin.castLE hinitA (Fin.castAdd (2*l) i)=
         (⟨i.val,by have := i.isLt; omega⟩ : Fin (b+l+2*t)) := Fin.ext rfl
     rw [hidx] at he
-    simpa [p,T,S,PA] using he
+    have he' : pA ⟨i.val,by have := i.isLt; omega⟩ = PA i := by
+      simpa [T,S] using he
+    exact congrArg Subtype.val he'
   have p_ny (i : Fin (2*l)) :
       p ⟨2*t+1+i.val,by have := i.isLt; omega⟩=ny i := by
-    have he := congrArg Subtype.val (hpA (Fin.natAdd (2*t+1) i))
+    have he := hpA (Fin.natAdd (2*t+1) i)
     have hidx : Fin.castLE hinitA (Fin.natAdd (2*t+1) i)=
         (⟨2*t+1+i.val,by have := i.isLt; omega⟩ : Fin (b+l+2*t)) := Fin.ext rfl
     rw [hidx] at he
-    simpa [p,T,S,nyA] using he
+    have he' : pA ⟨2*t+1+i.val,by have := i.isLt; omega⟩ = nyA i := by
+      simpa [T,S] using he
+    exact congrArg Subtype.val he'
   have q_nx (i : Fin (2*k)) :
       q ⟨i.val,by have := i.isLt; omega⟩=nx i := by
     exact congrArg Subtype.val (hqB i)

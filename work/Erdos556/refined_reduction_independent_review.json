@@ -1,0 +1,22 @@
+{
+  "H1_exact_R1": true,
+  "H2_exact_R1": true,
+  "H3_exact_R1": true,
+  "H4_exact_permuted_stability": true,
+  "main_type": "H1 \u2192 H2 \u2192 H3 \u2192 H4 \u2192 type_of% @Erdos556.erdos_556.variants.benevides_skokan_large_even",
+  "refined_source_sha256": "df89b707ed7823f86aebbe738d8b403b1ddc36e640506441a51c0d2ae4e86299",
+  "repo_source_same": true,
+  "whole_composition_audit": {
+    "source": "RefinedWholeAudit.lean",
+    "source_sha256": "a8be2de898a070410783c599ab1fb8319f73dfdc564021434cdef84495686f75",
+    "exit_code": 0,
+    "olean_emitted": true,
+    "theorem": "MatchingStability.refined_large_even_ramsey",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "warnings": "Missing module docstring in the audit wrapper only"
+  }
+}

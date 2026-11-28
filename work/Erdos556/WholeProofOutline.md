@@ -8,8 +8,9 @@ The target is the eventual exact equality
   R_3(C_n)=2n\qquad\text{for every sufficiently large even }n.
 \]
 
-Here the Ramsey number concerns ordinary, proper edge colorings of complete
-graphs, and containment means a subgraph copy, not an induced copy. This is
+Here the Ramsey number concerns edge colorings of complete graphs in which
+each edge receives exactly one of three colors. Containment means a
+subgraph copy, not an induced copy. This is
 the theorem of Benevides and Skokan [BS09, Theorem 1]. The Lean target is
 
 ```lean
@@ -64,7 +65,7 @@ upper bound, including the infimum definition of the Ramsey number.
 
 ## 2. The three host configurations
 
-For the upper bound, start with a proper coloring of \(K_{4M}\). All
+For the upper bound, start with a three-coloring of the edges of \(K_{4M}\). All
 patterns permit a permutation of the three colors. For a partition
 \((A,B,C,D)\), let the **six-join pattern** mean the table above, with
 every indicated bipartite density at least \(1-\rho\).

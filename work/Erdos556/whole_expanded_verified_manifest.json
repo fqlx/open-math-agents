@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-11-28T02:30:07.028047+00:00",
+  "source": "WholeExpandedAudit.lean",
+  "source_sha256": "fc2ca4b0349796b10c4a4d4f85dd8767e513993c75e37884fbea2431965c0b18",
+  "size": 912593,
+  "log_errors": 0,
+  "final_audit_line": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "statement": "type_of% @Erdos556.erdos_556.variants.benevides_skokan_large_even",
+  "scope": "Expanded single-file direct Lean check. Project reference gate pending compact source within512KiB."
+}

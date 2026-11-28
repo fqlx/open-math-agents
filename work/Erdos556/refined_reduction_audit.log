@@ -1,0 +1,21 @@
+/workspace/scratch/9eb232292519/RefinedReductionAudit.lean:197:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/RefinedReductionAudit.lean:199:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/RefinedReductionAudit.lean:214:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/RefinedReductionAudit.lean:216:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/RefinedReductionAudit.lean:231:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/9eb232292519/RefinedReductionAudit.lean:233:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.R_Erdos556_erdos_556_variants_benevides_skokan_large_even_R3.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
